@@ -1,0 +1,39 @@
+# Core data science
+pandas>=2.0
+numpy>=1.24
+matplotlib
+seaborn
+scipy
+networkx
+
+# NLP / text
+gensim>=4.3
+rapidfuzz
+tqdm
+
+# File formats
+openpyxl
+
+# Vector search (needed for notebooks 02, 03)
+faiss-cpu
+
+# Jupyter
+jupyterlab
+ipykernel
+
+# Historic Dutch text normalisation + Word2Vec pipeline
+# (also provides the `historic-prepare-corpus` / `historic-train-w2v` CLI tools)
+historic-matcher @ git+https://github.com/HoekR/historic-matcher
+
+# LLM backends  ─────────────────────────────────────────────────────────────────
+# Ollama (free, runs locally — https://ollama.com)
+ollama
+
+# Uncomment the line below if you want to use OpenAI instead of Ollama:
+# openai
+
+# Optional — needed only for notebooks 05 and 07 (SBERT / transformer models)
+# These pull in ~2 GB of PyTorch; skip unless you need them.
+# sentence-transformers
+# transformers
+# torch

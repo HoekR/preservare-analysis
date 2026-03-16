@@ -1,0 +1,455 @@
+Pref_label,w2v_type,w2v_conf,sbert_type,sbert_conf
+agterbout,seafood,0.9249,nut,0.625
+ajuin,vegetable,0.7797,spice,0.6607000231742859
+alantwortel,preparation_action,0.7867,spice,0.6807000041007996
+Almattes zout,preservative,0.8141,condiment,0.5848000049591064
+amandeleye,,,spice,0.6220999956130981
+angelieren,,,fish,0.8105999827384949
+anijs,condiment,0.8707,nut,0.5669999718666077
+anyszaad,dairy,0.8249,spice,0.7064999938011169
+appelmoes,nut,0.8825,spice,0.6850000023841858
+appeltaerten,,,spice,0.6116999983787537
+Arabische gom,nut,0.8595,spice,0.4404999911785126
+arani-schellen,,,spice,0.5974000096321106
+Armenische bolus,,,spice,0.5748000144958496
+asch,grain,0.8856,spice,0.6348999738693237
+asschensalt,,,spice,0.6543999910354614
+augurk,,,spice,0.7874000072479248
+azijn van zeeajuin,alcoholic_beverage,0.8327,fish,0.7390999794006348
+baaizout,,,spice,0.5403000116348267
+basilicum,herb,0.8799,vegetable,0.6467000246047974
+Bayzout,,,fish,0.4361000061035156
+beatilles,meat,0.8132,spice,0.6531999707221985
+been,seafood,0.8172,nut,0.539900004863739
+bes,,,spice,0.7114999890327454
+beuling,meat,0.9237,nut,0.619700014591217
+biet,vegetable,0.8973,spice,0.6248999834060669
+bigge,seafood,0.9302,spice,0.4772000014781952
+blaas,implement,0.7602,spice,0.6567999720573425
+blad,meat,0.7762,spice,0.7290999889373779
+blancmengier,preparation_action,0.6772,spice,0.6496999859809875
+bloed,meat,0.8083,needs_review,0.313400000333786
+bloemkool,vegetable,0.8769,flower,0.8378999829292297
+bloemstengels,,,flower,0.9624000191688538
+bloessem,fruit,0.8181,flower,0.8274000287055969
+Boccus sout,preparation_action,0.6799,spice,0.5654000043869019
+bonk,,,grain,0.5282999873161316
+boom-olie,,,condiment,0.45210000872612
+borstbeen,,,dairy,0.4009000062942505
+Borstorffer-appelen,,,spice,0.5946000218391418
+bottels,preservative,0.7786,spice,0.7348999977111816
+bouiljon,,,spice,0.7174999713897705
+bout,seafood,0.6251,nut,0.677299976348877
+bramboos,,,spice,0.7095999717712402
+brisiert eyeren,dairy,0.7126,spice,0.5820000171661377
+broodzuiker,nut,0.8405,grain,0.9111999869346619
+Bruagie sout,preparation_action,0.6799,spice,0.6280999779701233
+bruwet,preparation_action,0.6743,nut,0.7330999970436096
+bruyn sause,preparation_action,0.6633,spice,0.698199987411499
+bruyn taerten,preparation_action,0.7635,spice,0.7035999894142151
+bry,dairy,0.8549,spice,0.6607000231742859
+buuckzieck [haring],,,seafood,0.58160001039505
+buykvis,flower,0.8685,spice,0.751800000667572
+Cadix zout,preservative,0.8141,condiment,0.621399998664856
+caes-taerte,,,spice,0.5925999879837036
+Cageliary zout,preservative,0.8141,condiment,0.6923999786376953
+calani aromatice,,,condiment,0.5228000283241272
+calijsken,preparation_action,0.7488,spice,0.49149999022483826
+calmus,,,spice,0.6090999841690063
+campernoellien,preparation_action,0.8059,spice,0.7111999988555908
+canarij suycker,condiment,0.7105,spice,0.7515000104904175
+candeel,,,nut,0.715399980545044
+caneel,fruit,0.6986,spice,0.6172999739646912
+caneelpoeder,alcoholic_beverage,0.6551,spice,0.6104000210762024
+canijnpasteien,,,seafood,0.6790000200271606
+capuynpasteyen,,,spice,0.6686999797821045
+cardamome,,,spice,0.4896000027656555
+cardoenen,preparation_action,0.8165,spice,0.7156000137329102
+caroten,preparation_action,0.7234,spice,0.484499990940094
+carper-pastey,,,spice,0.572700023651123
+chalotte,sauce,0.8519,spice,0.6976000070571899
+cicers,preparation_action,0.7326,spice,0.7425000071525574
+ciderazijn,,,spice,0.698199987411499
+citroensaus,vegetable,0.7747,spice,0.7024999856948853
+citroenschillen,fruit,0.8608,spice,0.8428999781608582
+claer [haring],preparation_action,0.6728,spice,0.4973999857902527
+clare pekel,preservative,0.7869,nut,0.5476999878883362
+cochenilje,,,spice,0.5892999768257141
+comijn,alcoholic_beverage,0.5944,spice,0.5516999959945679
+confijt,,,nut,0.6233000159263611
+confituur,,,spice,0.5730000138282776
+conserf,nut,0.7527,spice,0.6894000172615051
+conserf om lang gezond te leven,preservative,0.8212,needs_review,0.37290000915527344
+cornoelje,,,spice,0.7953000068664551
+cotteletten,vegetable,0.7707,spice,0.79830002784729
+coude sause,preparation_action,0.6992,sauce,0.7249000072479248
+couli,vegetable,0.8266,spice,0.531499981880188
+cruyden,preparation_action,0.6676,spice,0.5289000272750854
+dadel,,,spice,0.7013999819755554
+deeg,dairy,0.7353,spice,0.7296000123023987
+dilzaad,,,spice,0.5536999702453613
+dooier,,,seafood,0.4961000084877014
+droge wijnazijn,alcoholic_beverage,0.8165,spice,0.7404999732971191
+druif,,,spice,0.5873000025749207
+duiven,meat,0.7174,seafood,0.6191999912261963
+edickloock,,,spice,0.5734000205993652
+een gruen saus,grain,0.8148,meat,0.6879000067710876
+eiwit,preservative,0.8152,meat,0.46790000796318054
+ert,,,nut,0.6578999757766724
+ertnat,herb,0.8372,nut,0.8281000256538391
+eyeren Lombaert,dairy,0.7126,spice,0.5669000148773193
+faisanten,seafood,0.6337,spice,0.7031000256538391
+fijn poeder,condiment,0.6769,spice,0.6100000143051147
+fijn zout haring,flower,0.8739,condiment,0.7240999937057495
+finen case,alcoholic_beverage,0.6031,spice,0.6642000079154968
+flierazijn,,,spice,0.6557999849319458
+fockharinck,,,spice,0.5565999746322632
+Frans sout,preparation_action,0.6799,spice,0.4205000102519989
+frikkadel,,,spice,0.8770999908447266
+fruit,sauce,0.7893,fruit,1.0
+gaffereyden van vissen,seafood,0.6447,fish,0.8396000266075134
+gal,seafood,0.9251,nut,0.6992999911308289
+galanga,,,spice,0.6715999841690063
+gebrokene [haring],,,needs_review,0.39559999108314514
+geel poeder,condiment,0.7326,spice,0.573199987411499
+geit,,,spice,0.6578999757766724
+gelatine,,,grain,0.5989999771118164
+gelei buiten de vasten,preservative,0.8046,spice,0.7235000133514404
+gengeberpoeder,condiment,0.6467,spice,0.6743000149726868
+gerst,implement,0.8421,spice,0.7409999966621399
+geschoten haring,fish,0.9514,spice,0.7742999792098999
+gezouten gans,vegetable,0.8148,seafood,0.8393999934196472
+ghecloven nonnen,,,spice,0.5447999835014343
+ghedopte eyeren,dairy,0.7126,spice,0.4675999879837036
+ghereurt eyeren,dairy,0.7126,spice,0.5023000240325928
+goed grof zout,sauce,0.8648,condiment,0.7206000089645386
+goed klein zout,sauce,0.8345,condiment,0.6618000268936157
+goed wit zout,grain,0.8936,condiment,0.6855000257492065
+goed zout,preservative,0.8423,condiment,0.6859999895095825
+"goede loflicken ende stercken peeckel, daer eenen harinck op driven mach",preparation_action,0.8143,seafood,0.6197999715805054
+goede sause,preparation_action,0.6782,sauce,0.6358000040054321
+goede scarpen pekel,preservative,0.8286,needs_review,0.38850000500679016
+goede wijnazijn,alcoholic_beverage,0.822,nut,0.5267999768257141
+gort,implement,0.7649,nut,0.691100001335144
+Goud-peppelingen,,,spice,0.4374000132083893
+gouwieren,,,spice,0.6965000033378601
+grana paradisi,,,spice,0.5938000082969666
+groene pruimen,vegetable,0.7871,flower,0.6680999994277954
+groente,sauce,0.8165,vegetable,1.0
+grof zout,herb,0.8557,condiment,0.6712999939918518
+gruen loock,preparation_action,0.7009,spice,0.48330000042915344
+gruenen rintvleesche,preparation_action,0.6699,spice,0.8841999769210815
+haanekammen,sauce,0.7939,spice,0.7465999722480774
+haas,seafood,0.8216,spice,0.616599977016449
+harecot,,,spice,0.6679999828338623
+hart,seafood,0.9085,needs_review,0.3179999887943268
+herde case,preparation_action,0.6421,seafood,0.48260000348091125
+hersens,,,needs_review,0.3714999854564667
+hert,preparation_action,0.7797,spice,0.6333000063896179
+hoender,,,spice,0.6304000020027161
+hoesblase,,,spice,0.7193999886512756
+hom,fish,0.8959,nut,0.5195000171661377
+hooftharinck,,,spice,0.48989999294281006
+hoorn,,,nut,0.6894999742507935
+huid,seafood,0.8826,spice,0.5565000176429749
+hutspot,preparation_action,0.8631,spice,0.6222000122070312
+hutspot van steur,preparation_action,0.748,spice,0.7218999862670898
+huysenblas,condiment,0.7465,spice,0.744700014591217
+ijlge de Maijs sout,preparation_action,0.7671,nut,0.6938999891281128
+ingelegen steelmoes,vegetable,0.826,needs_review,0.39590001106262207
+jenever,,,spice,0.6079000234603882
+jenever-besien,,,spice,0.48969998955726624
+Jespi,,,spice,0.6710000038146973
+jus,flower,0.8965,spice,0.6814000010490417
+kaas,dairy,0.8307,spice,0.6922000050544739
+kakebeenen,seafood,0.9009,spice,0.7990999817848206
+kalf,meat,0.9062,spice,0.7555999755859375
+kalfs-bonk,,,spice,0.6931999921798706
+kalfsborst,vegetable,0.8495,spice,0.8215000033378601
+kalfsgehakt,vegetable,0.7747,meat,0.824400007724762
+kalfsnat,grain,0.8923,spice,0.7764000296592712
+kalfspooten,implement,0.911,spice,0.838699996471405
+kalfsvoeten,grain,0.8959,spice,0.8532999753952026
+kappertjes,,,spice,0.8578000068664551
+karbonade,meat,0.8887,spice,0.527400016784668
+kars,,,spice,0.777999997138977
+karwey,nut,0.9452,spice,0.567799985408783
+kastanje,,,spice,0.6531000137329102
+kers,,,spice,0.7421000003814697
+kervel,nut,0.7705,spice,0.7146999835968018
+kieckenpasteyen,,,spice,0.8723000288009644
+kieken,vegetable,0.8348,spice,0.755299985408783
+kieuwen,fish,0.8651,spice,0.7170000076293945
+kievits eijeren,nut,0.7221,spice,0.7907000184059143
+kimmeneyen binnen de vasten,preparation_action,0.8127,seafood,0.8102999925613403
+klein zout,sauce,0.8019,condiment,0.6096000075340271
+klipzout,,,spice,0.6510999798774719
+klokhuizen,,,nut,0.7469000220298767
+knoedels,implement,0.8155,spice,0.8101000189781189
+knollen,vegetable,0.9243,spice,0.6843000054359436
+knyckharinck van den gaylycxte harinck,seafood,0.6814,spice,0.5182999968528748
+koffie,,,sauce,0.4975999891757965
+konijnen,,,seafood,0.5871999859809875
+kool,vegetable,0.8836,nut,0.6632000207901001
+korent,,,spice,0.7876999974250793
+korfharing,,,spice,0.7663999795913696
+koriander,,,spice,0.5782999992370605
+korrels,nut,0.7838,spice,0.8062000274658203
+korst,grain,0.7297,spice,0.737500011920929
+krakelingen,dairy,0.8419,spice,0.8094000220298767
+kriecken,preparation_action,0.7358,spice,0.7279000282287598
+krijt,,,spice,0.7623999714851379
+kruid,meat,0.7962,spice,0.7993999719619751
+kruim,grain,0.8551,spice,0.745199978351593
+kruisbessen,sauce,0.7743,spice,0.6377999782562256
+kruysmunt,flower,0.8721,spice,0.7986000180244446
+kuijtsich haring,fish,0.9514,spice,0.5776000022888184
+kwee,,,spice,0.8305000066757202
+kwee-sap,,,sauce,0.8543000221252441
+lam,meat,0.9158,spice,0.5414999723434448
+lamspootjens,vegetable,0.8326,spice,0.7965999841690063
+lauwrier,flower,0.8663,spice,0.7171000242233276
+lecfriten,,,spice,0.7437999844551086
+leeuwercken,,,spice,0.7930999994277954
+lenden,,,spice,0.6933000087738037
+lever,fish,0.7388,spice,0.41600000858306885
+liefcoecken,,,spice,0.6523000001907349
+limoen,flower,0.8222,sauce,0.789900004863739
+limoenschil,flower,0.9281,sauce,0.7937999963760376
+Lissabons zout,preservative,0.8141,condiment,0.5906000137329102
+Lombaertspoedere,,,spice,0.6674000024795532
+lysters,fish,0.8742,spice,0.8151000142097473
+maag,,,grain,0.5249999761581421
+malveseye,,,spice,0.5601999759674072
+marjolein,,,spice,0.5845000147819519
+meel,grain,0.8073,spice,0.6488000154495239
+meelsuckere,,,seafood,0.7210000157356262
+meer-braassem,,,spice,0.6233999729156494
+merels,preparation_action,0.8198,spice,0.7742000222206116
+merg,meat,0.7611,nut,0.6610999703407288
+moerbes,,,spice,0.7059000134468079
+moerteroel,,,spice,0.7702999711036682
+moeskruid,,,spice,0.7505000233650208
+mol,seafood,0.7436,spice,0.6601999998092651
+morreharinck,,,spice,0.4819999933242798
+morwe caes,preparation_action,0.6308,spice,0.614799976348877
+most,condiment,0.8141,spice,0.5052000284194946
+mostacciolen,condiment,0.739,seafood,0.8650000095367432
+mosterdsaus,,,spice,0.9031000137329102
+mout,,,spice,0.7574999928474426
+munt,flower,0.9051,spice,0.7455000281333923
+muscus,nut,0.8717,spice,0.5317000150680542
+mussen,,,spice,0.7663000226020813
+myram,vegetable,0.7978,spice,0.6938999891281128
+nachtgamelen harinck,,,nut,0.7875999808311462
+nagelgruis,,,spice,0.7383999824523926
+nagelpoeder,condiment,0.6953,spice,0.598800003528595
+nier,sauce,0.9071,spice,0.5058000087738037
+niervet,meat,0.8424,spice,0.6758999824523926
+nootloock,,,spice,0.552299976348877
+oblien,,,spice,0.6870999932289124
+Olderdoms sout,preparation_action,0.6799,needs_review,0.2903999984264374
+olie,preparation_action,0.7418,condiment,0.5867999792098999
+oliekoek,,,spice,0.8508999943733215
+olijf,,,spice,0.6833000183105469
+ombequaem groff sout,preparation_action,0.6799,spice,0.7958999872207642
+onbequaem sout,preparation_action,0.6799,nut,0.6080999970436096
+oog,seafood,0.9124,spice,0.41999998688697815
+oranjeschil,flower,0.8803,spice,0.6381999850273132
+orego,spice,0.8817,nut,0.6980000138282776
+os,meat,0.6987,spice,0.6395999789237976
+ossevet,meat,0.9108,spice,0.7674999833106995
+paddestoel,,,herb,0.5823000073432922
+paeschpasteien,,,spice,0.830299973487854
+palinckpasteyen,,,spice,0.475600004196167
+pameie,,,spice,0.6833000183105469
+panckoecken,,,seafood,0.597000002861023
+pappe,,,spice,0.6254000067710876
+pareye,preparation_action,0.7346,spice,0.618399977684021
+parmesaan,,,spice,0.7390999794006348
+pastei,,,spice,0.6500999927520752
+pasteye van merghe,preparation_action,0.7027,spice,0.7947999835014343
+pasteyen van brasemen,preparation_action,0.6944,spice,0.7799999713897705
+pasteyen van calfvleessche,preparation_action,0.6699,meat,0.7488999962806702
+pasteyen van duyven,preparation_action,0.6801,nut,0.6442000269889832
+pasteyen van gansen,preparation_action,0.7109,spice,0.8356000185012817
+pasteyen van hasen,preparation_action,0.6912,grain,0.760699987411499
+pasteyen van merlaens,seafood,0.6284,fish,0.8565000295639038
+pasteyen van musschen,seafood,0.6284,spice,0.842199981212616
+pasteyen van pertrisen,preparation_action,0.6899,spice,0.7901999950408936
+pasteyen van rosetten,seafood,0.6284,flower,0.8070999979972839
+pasteyen van salme,preparation_action,0.7516,spice,0.5536999702453613
+pasteyen van wilden entvoghelen,preparation_action,0.7084,seafood,0.8942999839782715
+pauwen,,,seafood,0.6955999732017517
+paveraet,,,spice,0.8245999813079834
+pens,seafood,0.8308,spice,0.4406999945640564
+peper,spice,0.8016,sauce,0.64410001039505
+peperpoeder,condiment,0.6794,herb,0.6377000212669373
+peperwortel,vegetable,0.8822,spice,0.7526999711990356
+pertrisen,preparation_action,0.6527,spice,0.5278000235557556
+peterceliesaus,,,spice,0.7838000059127808
+pik,,,spice,0.6822999715805054
+pimpernel,flower,0.8994,spice,0.8201000094413757
+pistasje,,,spice,0.7971000075340271
+pompoen,,,spice,0.7250999808311462
+poot,seafood,0.8572,nut,0.6769000291824341
+Portugals sout,preparation_action,0.6799,needs_review,0.2745000123977661
+potagie,fish,0.8638,spice,0.5982999801635742
+potasch,preservative,0.8742,spice,0.5234000086784363
+potsuycere,,,spice,0.6338000297546387
+pottagie,vegetable,0.7048,spice,0.5964999794960022
+pour de duc,alcoholic_beverage,0.706,nut,0.6139000058174133
+prei,,,spice,0.7125999927520752
+prosint,,,nut,0.6776000261306763
+pudding,,,dairy,0.5706999897956848
+quaetbeleyt,,,spice,0.5425999760627747
+quendel,flower,0.8834,spice,0.7350000143051147
+raapsmout,,,spice,0.8019000291824341
+raeptsmout ghebernt,preparation_action,0.6622,spice,0.6037999987602234
+ratafia,,,spice,0.734000027179718
+recotten,nut,0.6703,spice,0.5608000159263611
+reiger,,,spice,0.7623999714851379
+Reinetten,,,spice,0.7321000099182129
+reuzel,grain,0.8124,spice,0.6801999807357788
+ribben,seafood,0.7491,meat,0.5425999760627747
+rijs,nut,0.7129,vegetable,0.49070000648498535
+rivierkrab,,,fish,0.5375999808311462
+rivierkreeft,,,fish,0.4203000068664551
+roffioelen,preparation_action,0.6523,spice,0.8242999911308289
+rogge,seafood,0.8666,spice,0.6499000191688538
+rollade,seafood,0.8258,spice,0.6664000153541565
+romp,seafood,0.9288,nut,0.550599992275238
+roode aalbezien,fruit,0.7701,spice,0.6875
+rookvleesch,vegetable,0.7538,meat,0.8154000043869019
+room,dairy,0.8522,needs_review,0.3400000035762787
+roomsaus,preservative,0.7506,spice,0.7699000239372253
+roose,nut,0.9211,spice,0.6026999950408936
+roosewater,condiment,0.6491,fish,0.5767999887466431
+rootsuyckere,,,spice,0.5591999888420105
+rossolis,,,spice,0.7300999760627747
+rozenazijn,,,spice,0.7749000191688538
+rozijn,,,spice,0.760699987411499
+rug,seafood,0.8761,spice,0.5993000268936157
+saenvladen,,,spice,0.546500027179718
+salie,flower,0.8642,spice,0.7656999826431274
+salm hutspot,preparation_action,0.7786,spice,0.6748999953269958
+salm-pastey,,,condiment,0.5821999907493591
+"salte gemenget van asschen-, Bay- of seelsalt",grain,0.7375,condiment,0.6186000108718872
+sane,preparation_action,0.715,nut,0.6410999894142151
+sause Robert,preparation_action,0.6094,grain,0.4652000069618225
+sause van okernoten,preparation_action,0.6949,sauce,0.7422999739646912
+schaap,meat,0.8909,spice,0.753000020980835
+schaape-vet,,,spice,0.7928000092506409
+schaapenat,flower,0.8928,spice,0.8458999991416931
+schaapevet,meat,0.9149,spice,0.8303999900817871
+schalbach,,,spice,0.5349000096321106
+schenkel,seafood,0.9181,spice,0.8033000230789185
+schijf,,,spice,0.7735999822616577
+schil,fruit,0.8552,spice,0.8206999897956848
+schildpad,,,seafood,0.6401000022888184
+schoon water,implement,0.7651,needs_review,0.36880001425743103
+schouder,seafood,0.9268,needs_review,0.33719998598098755
+schub,,,spice,0.7731000185012817
+seelsalt,,,nut,0.7200999855995178
+selderie,vegetable,0.8746,spice,0.7430999875068665
+Seudres zout,preservative,0.8141,condiment,0.6588000059127808
+sijroop,implement,0.8721,spice,0.7885000109672546
+sleden,preservative,0.8751,spice,0.6607999801635742
+slijm,seafood,0.7723,spice,0.7620999813079834
+sluperkens,,,spice,0.7705000042915344
+snip,,,spice,0.5192999839782715
+soep,,,sauce,0.5389999747276306
+sofferaen,alcoholic_beverage,0.5285,spice,0.71670001745224
+sop,herb,0.691,nut,0.6662999987602234
+Spaans sout,preparation_action,0.6799,fruit,0.4203000068664551
+specerij,,,spice,0.8805999755859375
+spicanardi,,,spice,0.6699000000953674
+spier,seafood,0.5808,spice,0.6108999848365784
+spijs,,,spice,0.7766000032424927
+spinazie,,,spice,0.6190000176429749
+spruit,,,spice,0.7670000195503235
+St. Maartens sout,preparation_action,0.6799,spice,0.5595999956130981
+St. Ubes zout,preservative,0.8141,condiment,0.5228999853134155
+stekelbesien,preparation_action,0.7438,spice,0.7983999848365784
+sterke wijnazijn,implement,0.9202,spice,0.5752000212669373
+Straets sout,preparation_action,0.6799,spice,0.6909000277519226
+stremsel,dairy,0.9326,spice,0.5845999717712402
+struif,nut,0.7975,spice,0.7077999711036682
+struyven,nut,0.8598,spice,0.6392999887466431
+struyven binnen der vastenen,alcoholic_beverage,0.7754,spice,0.7412999868392944
+stuer van Uccle,seafood,0.6447,spice,0.4797999858856201
+succaden,fruit,0.8153,spice,0.5422000288963318
+sulte,,,spice,0.7644000053405762
+suver [haring],,,spice,0.5641000270843506
+suyckercoecken,,,spice,0.6639000177383423
+suypen,preparation_action,0.7231,spice,0.7245000004768372
+swesers,preparation_action,0.7809,spice,0.5902000069618225
+taart,dairy,0.7103,grain,0.5770000219345093
+tarwe,grain,0.9501,spice,0.6176999807357788
+tarwen meel,dairy,0.882,spice,0.7426999807357788
+thee,grain,0.9001,nut,0.5763999819755554
+tijm,flower,0.924,spice,0.7369999885559082
+tonharinck,,,spice,0.53329998254776
+tornisol,alcoholic_beverage,0.6779,spice,0.8601999878883362
+tresie,,,spice,0.7235000133514404
+truffel,,,spice,0.8141000270843506
+vastenvladen,,,nut,0.6539999842643738
+veldhoen,meat,0.8607,spice,0.779699981212616
+venezoen,meat,0.8631,needs_review,0.3073999881744385
+venisoene,,,spice,0.48829999566078186
+venkel,flower,0.9225,nut,0.7149999737739563
+venkelzaad,flower,0.9341,nut,0.6632999777793884
+verjuis,grain,0.8185,spice,0.6796000003814697
+vet,meat,0.6114,nut,0.6638000011444092
+vijg,,,nut,0.6880000233650208
+vin,,,alcoholic_beverage,0.8544999957084656
+vink,,,nut,0.7416999936103821
+vislijm,,,spice,0.7455999851226807
+vissop,nut,0.8198,spice,0.7226999998092651
+vla,,,spice,0.7105000019073486
+vladen,,,nut,0.5246000289916992
+vleeschcruyt,preparation_action,0.761,meat,0.9157999753952026
+vleesnat,sauce,0.7759,meat,0.9602000117301941
+vleestaarten,,,meat,0.9649999737739563
+vleugel,seafood,0.7523,spice,0.7904999852180481
+vlies,seafood,0.8823,preservative,0.6391000151634216
+vlote,preparation_action,0.6936,spice,0.7796000242233276
+voet,preparation_action,0.8293,spice,0.43790000677108765
+vogel,meat,0.7849,seafood,0.6428999900817871
+vogelnesjes,flower,0.9038,seafood,0.7199000120162964
+voor-haaringh,,,spice,0.5289000272750854
+vors,,,spice,0.7426000237464905
+vulsel,preparation_action,0.7127,spice,0.840499997138977
+vuyl zout,preservative,0.8141,condiment,0.637499988079071
+wafel,,,spice,0.6420999765396118
+walnoten,,,spice,0.5611000061035156
+warm water,implement,0.8043,needs_review,0.3986999988555908
+water,implement,0.8196,fish,0.513700008392334
+waveraet,,,fish,0.4984000027179718
+wei,,,nut,0.5853999853134155
+wermoes,,,spice,0.625
+westindisch sout,preparation_action,0.6799,spice,0.5146999955177307
+wijngaards-ranken,,,fruit,0.4999000132083893
+wijnsteen,,,spice,0.7734000086784363
+wijnsuypen,,,alcoholic_beverage,0.7160999774932861
+wilde entvoghelen,preparation_action,0.6918,seafood,0.9139000177383423
+wilde gheyten,preparation_action,0.6918,seafood,0.8988999724388123
+wit poeder,dairy,0.6974,spice,0.6564000248908997
+witte zuiker,nut,0.8508,sauce,0.6636000275611877
+wrongel,nut,0.8957,needs_review,0.3944999873638153
+zee-aal,,,fish,0.6966000199317932
+zee-kreeft,,,fish,0.6675999760627747
+zeeajuin,,,fish,0.6571000218391418
+zeehaan,,,fish,0.7667999863624573
+zeekat,,,fish,0.7718999981880188
+zeem,alcoholic_beverage,0.6643,spice,0.7387999892234802
+zeeotter,,,spice,0.7123000025749207
+zoet-hout,,,spice,0.5916000008583069
+zoete azijn,flower,0.8737,sauce,0.7239999771118164
+zoete-melk,,,dairy,0.6801000237464905
+zout water,implement,0.8525,condiment,0.5735999941825867
+zuiver water,vegetable,0.835,fish,0.5049999952316284
+zult van vis,seafood,0.8085,fish,0.8712999820709229
+zuuring,vegetable,0.8498,spice,0.6078000068664551
+zwaan,,,seafood,0.7343999743461609
+zwoord,meat,0.8735,nut,0.6254000067710876

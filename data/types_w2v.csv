@@ -1,0 +1,480 @@
+Pref_label,predicted_type,confidence
+agterbout,seafood,0.9249
+ajuin,vegetable,0.7797
+alantwortel,preparation_action,0.7867
+Almattes zout,preservative,0.8141
+amandeleye,,
+angelieren,,
+anijs,condiment,0.8707
+anyszaad,dairy,0.8249
+appelmoes,nut,0.8825
+appeltaerten,,
+Arabische gom,nut,0.8595
+arani-schellen,,
+Armenische bolus,,
+asch,grain,0.8856
+asschensalt,,
+augurk,,
+azijn van zeeajuin,alcoholic_beverage,0.8327
+azijn zonder wijn,alcoholic_beverage,0.9132
+baaizout,,
+basilicum,herb,0.8799
+Bayzout,,
+beatilles,meat,0.8132
+bedorven wijn,alcoholic_beverage,0.8686
+been,seafood,0.8172
+bes,,
+beuling,meat,0.9237
+biet,vegetable,0.8973
+bigge,seafood,0.9302
+blaas,implement,0.7602
+blad,meat,0.7762
+blancmengier,preparation_action,0.6772
+bloed,meat,0.8083
+bloemkool,vegetable,0.8769
+bloemstengels,,
+bloessem,fruit,0.8181
+Boccus sout,preparation_action,0.6799
+bonk,,
+boom-olie,,
+borstbeen,,
+Borstorffer-appelen,,
+bottels,preservative,0.7786
+bouiljon,,
+bout,seafood,0.6251
+bramboos,,
+brisiert eyeren,dairy,0.7126
+broodzuiker,nut,0.8405
+Bruagie sout,preparation_action,0.6799
+bruwet,preparation_action,0.6743
+bruyn sause,preparation_action,0.6633
+bruyn taerten,preparation_action,0.7635
+bry,dairy,0.8549
+buuckzieck [haring],,
+buykvis,flower,0.8685
+Cadix zout,preservative,0.8141
+caes-taerte,,
+Cageliary zout,preservative,0.8141
+calani aromatice,,
+calijsken,preparation_action,0.7488
+calmus,,
+campernoellien,preparation_action,0.8059
+canarij suycker,condiment,0.7105
+candeel,,
+caneel,fruit,0.6986
+caneelpoeder,alcoholic_beverage,0.6551
+canijnpasteien,,
+capuynpasteyen,,
+cardamome,,
+cardoenen,preparation_action,0.8165
+caroten,preparation_action,0.7234
+carper-pastey,,
+chalotte,sauce,0.8519
+cicers,preparation_action,0.7326
+ciderazijn,,
+citroensap,sauce,0.8442
+citroensaus,vegetable,0.7747
+citroenschillen,fruit,0.8608
+claer [haring],preparation_action,0.6728
+clare pekel,preservative,0.7869
+cochenilje,,
+comijn,alcoholic_beverage,0.5944
+confijt,,
+confituur,,
+conserf,nut,0.7527
+conserf om lang gezond te leven,preservative,0.8212
+cornoelje,,
+cotteletten,vegetable,0.7707
+coude sause,preparation_action,0.6992
+couli,vegetable,0.8266
+cruyden,preparation_action,0.6676
+dadel,,
+de ergste wijn,alcoholic_beverage,0.8767
+deeg,dairy,0.7353
+dilzaad,,
+dooier,,
+droge wijnazijn,alcoholic_beverage,0.8165
+druif,,
+duiven,meat,0.7174
+edickloock,,
+een gruen saus,grain,0.8148
+eiwit,preservative,0.8152
+ert,,
+ertnat,herb,0.8372
+eyeren Lombaert,dairy,0.7126
+faisanten,seafood,0.6337
+fijn poeder,condiment,0.6769
+fijn zout haring,flower,0.8739
+finen case,alcoholic_beverage,0.6031
+flierazijn,,
+fockharinck,,
+Frans sout,preparation_action,0.6799
+frikkadel,,
+fruit,sauce,0.7893
+gaffereyden van vissen,seafood,0.6447
+gaffereyen van de gans,seafood,0.7525
+gal,seafood,0.9251
+galanga,,
+gebrokene [haring],,
+geel poeder,condiment,0.7326
+geit,,
+gelatine,,
+gelei buiten de vasten,preservative,0.8046
+gember,spice,0.8197
+gengeberpoeder,condiment,0.6467
+gepekeld ossevlees,meat,0.9
+gerookt ossevlees,meat,0.9027
+gerookt varkensvlees,meat,0.8684
+gerst,implement,0.8421
+geschoten haring,fish,0.9514
+gezouten gans,vegetable,0.8148
+gezouten vlees,meat,0.8585
+ghecloven nonnen,,
+ghedopte eyeren,dairy,0.7126
+ghereurt eyeren,dairy,0.7126
+goed grof zout,sauce,0.8648
+goed klein zout,sauce,0.8345
+goed wit zout,grain,0.8936
+goed zout,preservative,0.8423
+"goede loflicken ende stercken peeckel, daer eenen harinck op driven mach",preparation_action,0.8143
+goede sause,preparation_action,0.6782
+goede scarpen pekel,preservative,0.8286
+goede wijnazijn,alcoholic_beverage,0.822
+gom,nut,0.8595
+gort,implement,0.7649
+Goud-peppelingen,,
+goudsbloemen,flower,0.8944
+gouwieren,,
+grana paradisi,,
+groene pruimen,vegetable,0.7871
+groente,sauce,0.8165
+grof zout,herb,0.8557
+gruen loock,preparation_action,0.7009
+gruenen rintvleesche,preparation_action,0.6699
+haanekammen,sauce,0.7939
+haas,seafood,0.8216
+harecot,,
+hart,seafood,0.9085
+herde case,preparation_action,0.6421
+hersens,,
+hert,preparation_action,0.7797
+hoender,,
+hoesblase,,
+hom,fish,0.8959
+honing,nut,0.9001
+hooftharinck,,
+hoorn,,
+huid,seafood,0.8826
+hutspot,preparation_action,0.8631
+hutspot van steur,preparation_action,0.748
+huysenblas,condiment,0.7465
+ijlge de Maijs sout,preparation_action,0.7671
+ingelegen steelmoes,vegetable,0.826
+jenever,,
+jenever-besien,,
+Jespi,,
+jus,flower,0.8965
+kaas,dairy,0.8307
+kakebeenen,seafood,0.9009
+kalf,meat,0.9062
+kalfs-bonk,,
+kalfsborst,vegetable,0.8495
+kalfsgehakt,vegetable,0.7747
+kalfsnat,grain,0.8923
+kalfspooten,implement,0.911
+kalfsvoeten,grain,0.8959
+kappertjes,,
+karbonade,meat,0.8887
+kars,,
+karwey,nut,0.9452
+kastanje,,
+kers,,
+kervel,nut,0.7705
+kieckenpasteyen,,
+kieken,vegetable,0.8348
+kieuwen,fish,0.8651
+kievits eijeren,nut,0.7221
+kimmeneyen binnen de vasten,preparation_action,0.8127
+klein zout,sauce,0.8019
+klipzout,,
+klokhuizen,,
+knoedels,implement,0.8155
+knoflook,flower,0.9402
+knollen,vegetable,0.9243
+knyckharinck van den gaylycxte harinck,seafood,0.6814
+koffie,,
+konijnen,,
+kool,vegetable,0.8836
+korent,,
+korfharing,,
+koriander,,
+korrels,nut,0.7838
+korst,grain,0.7297
+krakelingen,dairy,0.8419
+kriecken,preparation_action,0.7358
+krijt,,
+kruid,meat,0.7962
+kruim,grain,0.8551
+kruisbessen,sauce,0.7743
+kruysmunt,flower,0.8721
+kuijtsich haring,fish,0.9514
+kwee,,
+kwee-sap,,
+lam,meat,0.9158
+lamspootjens,vegetable,0.8326
+lauwrier,flower,0.8663
+lecfriten,,
+leeuwercken,,
+lenden,,
+lever,fish,0.7388
+liefcoecken,,
+limoen,flower,0.8222
+limoensap,sauce,0.8274
+limoenschil,flower,0.9281
+Lissabons zout,preservative,0.8141
+Lombaertspoedere,,
+lysters,fish,0.8742
+maag,,
+malveseye,,
+marjolein,,
+meel,grain,0.8073
+meelsuckere,,
+meer-braassem,,
+merels,preparation_action,0.8198
+merg,meat,0.7611
+moerbes,,
+moerteroel,,
+moes,nut,0.8879
+moeskruid,,
+mol,seafood,0.7436
+morreharinck,,
+morwe caes,preparation_action,0.6308
+most,condiment,0.8141
+mostacciolen,condiment,0.739
+mosterdsaus,,
+mout,,
+munt,flower,0.9051
+muscus,nut,0.8717
+mussen,,
+myram,vegetable,0.7978
+nachtgamelen harinck,,
+nagelgruis,,
+nagelpoeder,condiment,0.6953
+nier,sauce,0.9071
+niervet,meat,0.8424
+nootloock,,
+oblien,,
+Olderdoms sout,preparation_action,0.6799
+olie,preparation_action,0.7418
+oliekoek,,
+olijf,,
+ombequaem groff sout,preparation_action,0.6799
+onbequaem sout,preparation_action,0.6799
+oog,seafood,0.9124
+oranjeschil,flower,0.8803
+orego,spice,0.8817
+os,meat,0.6987
+ossevet,meat,0.9108
+paddestoel,,
+paeschpasteien,,
+palinckpasteyen,,
+pameie,,
+panckoecken,,
+pappe,,
+pareye,preparation_action,0.7346
+parmesaan,,
+pastei,,
+pasteye van merghe,preparation_action,0.7027
+pasteyen van brasemen,preparation_action,0.6944
+pasteyen van calfvleessche,preparation_action,0.6699
+pasteyen van duyven,preparation_action,0.6801
+pasteyen van elebot,seafood,0.6284
+pasteyen van gansen,preparation_action,0.7109
+pasteyen van hasen,preparation_action,0.6912
+pasteyen van herten,seafood,0.6284
+pasteyen van merlaens,seafood,0.6284
+pasteyen van musschen,seafood,0.6284
+pasteyen van pertrisen,preparation_action,0.6899
+pasteyen van rosetten,seafood,0.6284
+pasteyen van salme,preparation_action,0.7516
+pasteyen van wilden entvoghelen,preparation_action,0.7084
+pauwen,,
+paveraet,,
+pens,seafood,0.8308
+peper,spice,0.8016
+peperpoeder,condiment,0.6794
+peperwortel,vegetable,0.8822
+pertrisen,preparation_action,0.6527
+peterceliesaus,,
+pik,,
+pimpernel,flower,0.8994
+pistasje,,
+pompoen,,
+poot,seafood,0.8572
+Portugals sout,preparation_action,0.6799
+potagie,fish,0.8638
+potasch,preservative,0.8742
+potsuycere,,
+pottagie,vegetable,0.7048
+pour de duc,alcoholic_beverage,0.706
+prei,,
+prosint,,
+pudding,,
+quaetbeleyt,,
+quendel,flower,0.8834
+raapsmout,,
+raeptsmout ghebernt,preparation_action,0.6622
+ratafia,,
+recotten,nut,0.6703
+reiger,,
+Reinetten,,
+reuzel,grain,0.8124
+ribben,seafood,0.7491
+rijs,nut,0.7129
+rivierkrab,,
+rivierkreeft,,
+roffioelen,preparation_action,0.6523
+rogge,seafood,0.8666
+rollade,seafood,0.8258
+romp,seafood,0.9288
+roode aalbezien,fruit,0.7701
+rookvleesch,vegetable,0.7538
+room,dairy,0.8522
+roomsaus,preservative,0.7506
+roose,nut,0.9211
+roosewater,condiment,0.6491
+rootsuyckere,,
+rossolis,,
+rozenazijn,,
+rozijn,,
+rug,seafood,0.8761
+saenvladen,,
+saffraan,spice,0.8149
+salie,flower,0.8642
+salm hutspot,preparation_action,0.7786
+salm-pastey,,
+"salte gemenget van asschen-, Bay- of seelsalt",grain,0.7375
+sane,preparation_action,0.715
+sause Robert,preparation_action,0.6094
+sause van okernoten,preparation_action,0.6949
+schaap,meat,0.8909
+schaape-vet,,
+schaapenat,flower,0.8928
+schaapevet,meat,0.9149
+schaapevlees,meat,0.8395
+schalbach,,
+schenkel,seafood,0.9181
+schijf,,
+schil,fruit,0.8552
+schildpad,,
+schoon water,implement,0.7651
+schouder,seafood,0.9268
+schub,,
+seelsalt,,
+selderie,vegetable,0.8746
+Seudres zout,preservative,0.8141
+sijroop,implement,0.8721
+sleden,preservative,0.8751
+slijm,seafood,0.7723
+sluperkens,,
+snip,,
+soep,,
+sofferaen,alcoholic_beverage,0.5285
+sop,herb,0.691
+Spaans sout,preparation_action,0.6799
+specerij,,
+spicanardi,,
+spier,seafood,0.5808
+spijs,,
+spinazie,,
+spruit,,
+St. Maartens sout,preparation_action,0.6799
+St. Ubes zout,preservative,0.8141
+stekelbesien,preparation_action,0.7438
+sterke wijnazijn,implement,0.9202
+Straets sout,preparation_action,0.6799
+stremsel,dairy,0.9326
+struif,nut,0.7975
+struyven,nut,0.8598
+struyven binnen der vastenen,alcoholic_beverage,0.7754
+stuer van Uccle,seafood,0.6447
+succaden,fruit,0.8153
+sulte,,
+suver [haring],,
+suyckercoecken,,
+suypen,preparation_action,0.7231
+swesers,preparation_action,0.7809
+taart,dairy,0.7103
+tarwe,grain,0.9501
+tarwen meel,dairy,0.882
+thee,grain,0.9001
+tijm,flower,0.924
+tonharinck,,
+tornisol,alcoholic_beverage,0.6779
+tresie,,
+truffel,,
+varken,meat,0.9038
+varkensdarmen,seafood,0.8508
+vastenvladen,,
+veldhoen,meat,0.8607
+venezoen,meat,0.8631
+venisoene,,
+venkel,flower,0.9225
+venkelzaad,flower,0.9341
+verjuis,grain,0.8185
+vet,meat,0.6114
+vijg,,
+vin,,
+vink,,
+vislijm,,
+vissop,nut,0.8198
+vla,,
+vladen,,
+vleeschcruyt,preparation_action,0.761
+vleesnat,sauce,0.7759
+vleestaarten,,
+vleugel,seafood,0.7523
+vlies,seafood,0.8823
+vlote,preparation_action,0.6936
+voet,preparation_action,0.8293
+vogel,meat,0.7849
+vogelnesjes,flower,0.9038
+voor-haaringh,,
+vors,,
+vulsel,preparation_action,0.7127
+vuyl zout,preservative,0.8141
+wafel,,
+walnoten,,
+warm water,implement,0.8043
+water,implement,0.8196
+waveraet,,
+wei,,
+wermoes,,
+westindisch sout,preparation_action,0.6799
+wijn,alcoholic_beverage,0.8686
+wijngaards-ranken,,
+wijnsteen,,
+wijnsuypen,,
+wilde entvoghelen,preparation_action,0.6918
+wilde gheyten,preparation_action,0.6918
+wit poeder,dairy,0.6974
+witte zuiker,nut,0.8508
+wrongel,nut,0.8957
+zee-aal,,
+zee-kreeft,,
+zeeajuin,,
+zeehaan,,
+zeekat,,
+zeem,alcoholic_beverage,0.6643
+zeeotter,,
+zoet-hout,,
+zoete azijn,flower,0.8737
+zoete-melk,,
+zout van graauwen zelle gesoden,condiment,0.8495
+zout van zout gesoden,condiment,0.8904
+zout water,implement,0.8525
+zuiver water,vegetable,0.835
+zult van vis,seafood,0.8085
+zuuring,vegetable,0.8498
+zwaan,,
+zwoord,meat,0.8735

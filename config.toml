@@ -1,0 +1,23 @@
+# config.toml — paths and hyperparameters for the preservation analysis
+# All relative paths are resolved from the repository root.
+#
+# ► To use a different recipe dataset: change `recept_csv` below
+#   and point it at your CSV file inside source_data/.
+
+[paths]
+# ── source data ───────────────────────────────────────────────────────────────
+recept_csv = "source_data/recipe_dataset_2.csv"   # ← edit this line for your dataset
+vocab_csv  = "source_data/Food_terms.csv"
+
+# ── pipeline outputs (do not edit unless you reorganise folders) ──────────────
+corpus      = "data/corpus.txt"
+phrases     = "data/phrases.txt"
+categories  = "data/categories.csv"
+w2v_model   = "models/w2v.bin"
+faiss_index = "models/faiss.index"
+
+[w2v]
+vector_size = 300
+window      = 8
+min_count   = 3
+epochs      = 12

@@ -1,0 +1,862 @@
+﻿Pref_label,Alt_label,Eng_translation,FoodOn,Lat_translation,Type,Definition,DEFINITION_FROM (Works),SUBCLASS_OF (Foods),SIMILAR_TO (Foods),HAS_QUALITY (Qualities),PRODUCT_OF (Practices),Last modified,ID
+aalbes,"aalbezien, aalbessen, aalbesie",currant,http://purl.obolibrary.org/obo/FOODON_03411528,,fruit,,,,,,,05/02/2026,FOO304
+aalbessengelei,aelbessie-gheley,currant jelly,http://purl.obolibrary.org/obo/FOODON_03305958,,fruit,,,,,,,08/12/2025,FOO147
+aardappel,aardappelen,potato,http://purl.obolibrary.org/obo/FOODON_03315354,,tuber,,,,,,,11/12/2025,FOO270
+abrikoos,"abricosen, abrikozen, abricoozen, apricozen, abricoosen",apricot,http://purl.obolibrary.org/obo/FOODON_00003476,,fruit,,,,,,,05/02/2026,FOO182
+afval,af-val,offal,http://purl.obolibrary.org/obo/FOODON_03400796,,meat,,,,,,,11/12/2025,FOO189
+agterbout,,,,,,,,,,,,05/02/2026,FOO1618
+ajuin,"aiuyn, ajuyn, ayun, uie, uien, uijen",,,,,,,,,,,05/02/2026,FOO1619
+alantwortel,,,,,,,,,,,,07/07/2025,FOO341
+Almattes zout,,,,,,,,,,,,19/12/2025,FOO1552
+amandel,amandelen,almond,http://purl.obolibrary.org/obo/FOODON_00003523,,nut,,,,,,,08/12/2025,FOO183
+amandeleye,amandelsaus,,,,,,,,,,,07/10/2025,FOO1100
+amandelmelk,"amandelenmelck, amandelenmelcke, melck van amandelen",almond milk,http://purl.obolibrary.org/obo/FOODON_00003157,,nut,,,,,,,11/12/2025,FOO104
+andijvie,andyvie,endive,http://purl.obolibrary.org/obo/FOODON_00002439,,vegetable,,,,,,,09/12/2025,FOO250
+angelieren,,,,,,,,,,,,14/10/2025,FOO1194
+anijs,anys,,,,,,,,,,,05/02/2026,FOO1620
+ansjovis,"anchovis, anchovissen, anchoves, anchioves",anchovy,http://purl.obolibrary.org/obo/FOODON_03316282,,fish,,,,,,,05/02/2026,FOO269
+anyszaad,,,,,,,,anijs,,,,05/02/2026,FOO1621
+appel,appelen,apple,http://purl.obolibrary.org/obo/FOODON_00002473,,fruit,,,,,,,09/12/2025,FOO236
+appelmoes,,,,,,,,,,,,05/02/2026,FOO1622
+appeltaerten,appeltaarten,,,,,,,"appel,taart",,,,07/10/2025,FOO1155
+Arabische gom,,,,,,,,,,,,28/10/2025,FOO1291
+arani-schellen,,,,,,,,,,,,07/10/2025,FOO1166
+Armenische bolus,,Armenian earth,,,,,,,,,,10/11/2025,FOO1325
+artisjok,"artichocken, artischokken, artichokken, artisjokken, artisokken",artichoke,http://purl.obolibrary.org/obo/FOODON_03301369,,vegetable,,,,,,,05/02/2026,FOO139
+artisjokken stoelen,artischokken stoelen,artichoke,http://purl.obolibrary.org/obo/FOODON_00003573,,vegetable,,,artisjok,,,,11/12/2025,FOO238
+asch,,ash,,,,,,,,,,10/11/2025,FOO1327
+asperge,"aspersjes, aspercies, aspergies, sparsjes",asparagus,http://purl.obolibrary.org/obo/FOODON_00003458,,vegetable,,,,,,,05/02/2026,FOO239
+aspergeboon,aspergieboonen,asparagus bean,http://purl.obolibrary.org/obo/FOODON_03000097,,vegetable,,,,,,,11/12/2025,FOO278
+asschensalt,,,,,,,,zout,,,,12/12/2025,FOO1492
+augurk,"agurk, augurkjens",,,,,,,,,,,07/07/2025,FOO324
+azijn,"edik, edick, edyck, edicx, azyn, azijns, edicke",vinegar,http://purl.obolibrary.org/obo/FOODON_03301705,acetum,preservative,,,,,,fermenteren,05/02/2026,FOO5
+azijn van zeeajuin,azyn van zééajuin,,,,,,,"azijn,zeeajuin",,,,09/07/2025,FOO503
+azijn zonder wijn,azyn zonder wyn,vinegar without wine,,,,,,azijn,,zonder wijn,,11/12/2025,FOO505
+baaizout,baijsout,bay salt,,,,,,zout,,,,07/01/2026,FOO1491
+baars,,perch,http://purl.obolibrary.org/obo/FOODON_03411557,,fish,,,,,,,08/12/2025,FOO172
+basilicum,,,,,,,,,,,,05/02/2026,FOO1624
+bastaert,bastairt,likely an adulterated sweet wine,,,alcoholic beverage,"zoete Spaanse wijn; (cf. Lindemans, 1952, p. 132) waarschijnlijk uitgegiste wijn waaraan honing werd toegevoegd",Een notabel boecxken van cokeryen,,,,,08/12/2025,FOO105
+Bayzout,,,,,,,,zout,,,,05/02/2026,FOO1691
+beatilles,,,,,,,,,,,,05/02/2026,FOO1625
+bedorven wijn,bedorven wyn,,,,,,,wijn,,bedorven,,09/07/2025,FOO507
+been,"beenderen, beenen",,,,,,,,,,,05/02/2026,FOO1626
+berbeel,"berbelen, berbeelen, barbeel",barbel,http://purl.obolibrary.org/obo/FOODON_03542214,,fish,,,,,,,27/11/2025,FOO102
+berberis,"barbarissen, berberissen",barberry,,,fruit,,,,,,,05/02/2026,FOO307
+berm,barm,,,,fish,,,,,,,07/07/2025,FOO388
+bes,"bezien, besien, bessen",,,,,,,,,,,05/02/2026,FOO322
+beschuit,,rusk,http://purl.obolibrary.org/obo/FOODON_03540162,,bakery,,,,,,,09/12/2025,FOO234
+bete-wortelen,,,,,vegetable,,,,,,,28/10/2025,FOO1288
+beuling,beulingen,,,,,,,,,,,05/02/2026,FOO1627
+bier,,beer,http://purl.obolibrary.org/obo/FOODON_03400847,"cerevisia, cervisia",alcoholic beverage,,,,,,,27/11/2025,FOO6
+biet,bietwortelen,,,,,,,,,,,05/02/2026,FOO1628
+bigge,,,,,,,,,,,,05/02/2026,FOO1629
+bipeper,,,,,sauce,"wintersaus bij vlees- en visgerechten, bereid uit\
+vleesnat of wijn, bruingeroosterd broodkruim en verscheidene kruiden en\
+specerijen.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1024
+blaas,,,,,,,,,,,,05/02/2026,FOO1631
+blad,"bladen, blaaden, blaadjens, blaadjes, bladeren",,,,,,,,,,,05/02/2026,FOO1630
+blancmengier,,,,,,"blancmanger, een gerecht van amandelmelk en gevogelte\
+(bijvoorbeeld kip), gekruid met specerijen en/of suiker. Niet te vergelijken met\
+de hedendaagse blancmanger, een roompudding met amandelen.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1026
+blikvis,blik-vis,,,,fish,,,,,,,07/07/2025,FOO368
+bloed,bloet,,,,,,,,,,,05/02/2026,FOO1632
+bloedpekel,"bloetpekel, bloetpekele",,,,preservative,,,pekel,,,,07/01/2026,FOO727
+bloem,"bloeme, bloemen, blom, blomme, blommen",flour,http://purl.obolibrary.org/obo/PO_0009046,farina,grain,,,,,,,05/02/2026,FOO4
+bloemkool,,,,,,,,,,,,05/02/2026,FOO1633
+bloemstengels,,flower stems,,,,,,,,,,26/11/2025,FOO1420
+bloessem,,,,,,,,,,,,05/02/2026,FOO1634
+Boccus sout,Boccussout,,,,,,,zout,,,,10/12/2025,FOO1459
+boerenbonen,"boere-boonen, boerenboonen","farmer's beans, broad beans",http://purl.obolibrary.org/obo/NCBITaxon_3906,,vegetable,,,,,,,09/12/2025,FOO251
+bokking,"gerookte haring, boekinck",bloater,http://purl.obolibrary.org/obo/FOODON_03542638,,fish,gerookte haring,,haring,,gerookt,roken,12/12/2025,FOO175
+bonk,,bone,,,,,,,,,,21/08/2025,FOO762
+boom-olie,boomoly,,,,,,,,,,,05/02/2026,FOO430
+boon,"bonen, boonen, boontjes",bean,http://purl.obolibrary.org/obo/FOODON_00002753,,vegetable,,,,,,,05/02/2026,FOO282
+borstbeen,,,,,,,,been,,,,05/02/2026,FOO1635
+Borstorffer-appelen,,,,,,,,appel,,,,15/09/2025,FOO931
+bot,,flounder,http://purl.obolibrary.org/obo/FOODON_03304735,,fish,,,,,,,08/12/2025,FOO176
+boter,"booter, botere, boters, botter",butter,http://purl.obolibrary.org/obo/FOODON_03310351,butyrum,dairy,,,,,,,05/02/2026,FOO75
+bottels,,,,,,,,,,,,10/11/2025,FOO1331
+bouiljon,bouillon,,,,,,,,,,,21/08/2025,FOO760
+bout,bouten,,,,,,,,,,,05/02/2026,FOO1636
+braadharing,braad-haring,roasted herring,http://purl.obolibrary.org/obo/FOODON_03411414 http://purl.obolibrary.org/obo/FOODON_00002744,,fish,,,haring,,,braden,08/12/2025,FOO173
+brabantse worst,brabandsche worst,Brabant sausage,http://purl.obolibrary.org/obo/FOODON_03543950,,"meat,bakery",meat filling in a roll of white yeast-risen bread dough,,worst,,brabants,,11/12/2025,FOO274
+bramboos,"bramboozen, brambozen",,,,,,,,,,,05/02/2026,FOO321
+brandewijn,brandewyn,brandy,http://purl.obolibrary.org/obo/FOODON_03301632,,alcoholic beverage,,,,,,,05/02/2026,FOO268
+brasem,"braseme, brasemen, braassem",bream,http://purl.obolibrary.org/obo/FOODON_03412388,,fish,,,,,,,08/12/2025,FOO136
+brisiert eyeren,,,,,,,,ei,,brisiert,,07/10/2025,FOO1163
+brood,"broode, brooden, broodjens, broodjes, broot, broots",bread,,panis,bakery,,,,,,,05/02/2026,FOO563
+broodzuiker,"broodsuiker, broodsuijker, broodsuyker, brootsuiker, brootsuicker, brootsuycker, brootsuickere, brootsuyckers, brootsuykere",sugarloaf,,,,"witte suiker van\
+suikerbroden. Deze suiker was geschraapt van een kegelvormig suikerbrood,\
+de meest gangbare vorm waarin de geraffineerde rietsuiker op de markt kwam.",Een notabel boecxken van cokeryen,suiker,,,,05/02/2026,FOO597
+Bruagie sout,"Brouwaerts sout, brouagie zout",,,,,,,zout,,,,07/01/2026,FOO1454
+bruinvis,bruynvis,,,,fish,,,,,,,07/07/2025,FOO382
+bruwet,"brouwet, ragoût, ragou, ragout",,,,,,,,,,,05/02/2026,FOO1033
+bruyn sause,,,,,,,,saus,,bruyn,,07/10/2025,FOO1118
+bruyn taerten,,,,,,,,taart,,bruyn,,07/10/2025,FOO1153
+bry,,,,,,,,,,,,05/02/2026,FOO1638
+buuckzieck [haring],,,,,,,,haring,,,,12/12/2025,FOO1505
+buykvis,,,,,,,,,,,,05/02/2026,FOO1639
+Cadix zout,,,,,,,,zout,,,,19/12/2025,FOO1554
+caes-taerte,"case-toerte, caestaerten",cheese pie,,,,,,"kaas,taart",,,,11/12/2025,FOO330
+Cageliary zout,,,,,,,,zout,,,,19/12/2025,FOO1555
+calani aromatice,"calini aromatici, calani aromantise",,,,,"lees\
+calami aromatici, Acorus calamus L., ook kalmoes of calmus geheten, de wortel\
+van een in Indië groeiend riet. Artsenijgewas. Een vluchtige olie maakt alle\
+delen van de plant sterk geurend (naar Deventer Koek).",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1030
+calijsken,,,,,,"krachtige lepelkost, soort potagie, met jong gevogelte als\
+hoofdbestanddeel.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1029
+calmus,,,,,,"wortelstok van Acorus calamus L., ook kalmoes geheten. Zie calani aromatici.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1031
+campernoellien,"campernoele, campernoelien",,,,,,,,,,,05/02/2026,FOO1641
+canarij suycker,canare-suycker,,,,,,,suiker,,,,05/02/2026,FOO1642
+candeel,,,,,,"lepelkost als potagie gegeten en bereid uit bier of wijn, ook wel\
+vleesnat, eieren eventueel wat bloem en suiker. Ook ‘suypen’ genoemd.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1032
+caneel,"caneele, caneels, canneel",,,,,,,,,,,05/02/2026,FOO1643
+caneelpoeder,canneelpoeder,,,,,,,caneel,,,,05/02/2026,FOO1644
+canijnpasteien,,,,,,,,"pastei,konijnen",,,,07/10/2025,FOO1138
+capuynpasteyen,,,,,,,,"kapoen,pastei",,,,07/10/2025,FOO1126
+cardamome,,cardamom,,,,,,,,,,18/08/2025,FOO596
+cardoenen,,,,,,,,,,,,05/02/2026,FOO1645
+caroten,,,,,,,,,,,,05/02/2026,FOO1646
+carper-pastey,,,,,,,,"karper,pastei",,,,07/07/2025,FOO339
+chalotte,chalotten,,,,,,,,,,,05/02/2026,FOO1647
+champignons,champions,mushrooms,http://purl.obolibrary.org/obo/FOODON_03540784,,mushroom,,,,,,,05/02/2026,FOO252
+cicers,,,,,,,,,,,,05/02/2026,FOO1648
+cider,"appeldrank, cyder",cider,http://purl.obolibrary.org/obo/FOODON_03303062,,alcoholic beverage,,,,,,fermenteren,09/12/2025,FOO237
+ciderazijn,azyn van ciderdrank,cider vinegar,,,,,,"azijn,cider",,,,11/12/2025,FOO506
+citroen,citroenen,lemon,http://purl.obolibrary.org/obo/FOODON_03315104,,fruit,,,,,,,27/11/2025,FOO83
+citroensap,,,,,,,,citroen,,,,05/02/2026,FOO1649
+citroensaus,,,,,,,,citroen,,,,05/02/2026,FOO1650
+citroenschillen,citroenschil,,,,,,,citroen,,,,05/02/2026,FOO327
+claer [haring],,,,,,,,haring,,,,12/12/2025,FOO1497
+clare pekel,claer pekele,,,,,,,pekel,,,,12/12/2025,FOO1507
+clareyt,,,,,alcoholic beverage,kruidenwijn,Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1036
+cochenilje,,cochineal,,,,,,,,,,15/09/2025,FOO933
+comijn,komijn,,,,,,,,,,,07/10/2025,FOO1097
+compote,compot,compote,http://purl.obolibrary.org/obo/FOODON_03541830,,fruit,,,,,,,11/12/2025,FOO271
+confijt,,,,,,,,,,,,08/07/2025,FOO432
+confituur,"confituren, confituuren",jam,http://purl.obolibrary.org/obo/FOODON_03305304,,,,,,,,,05/02/2026,FOO249
+conserf,,preserve,http://purl.obolibrary.org/obo/FOODON_03490204,,,,,,,,,27/11/2025,FOO70
+conserf om lang gezond te leven,,preserves for a long and healthful life,,,,,,conserf,,om lang gezond te leven,,09/12/2025,FOO243
+conserf van citroenen in koekjes,,preserves of citron in cookies,http://purl.obolibrary.org/obo/FOODON_03301585 http://purl.obolibrary.org/obo/FOODON_00003659 http://purl.obolibrary.org/obo/FOODON_03305304,,"fruit,bakery",,,"conserf,citroen,koek",,,,09/12/2025,FOO244
+conserf van oranjebloesem in koekjes,conserf van oranje-bloesem in koekjes,preserves of orange-blossom,http://purl.obolibrary.org/obo/FOODON_03411339 http://purl.obolibrary.org/obo/FOODON_00002158,,flower,,,"conserf,koek,oranjebloesem",,,,09/12/2025,FOO246
+conserf van violier-bloemen in koekjes,,violet flower preserves,http://purl.obolibrary.org/obo/NCBITaxon_13757 http://purl.obolibrary.org/obo/FOODON_00002158,,flower,,,"conserf,koek,violierbloemen",,,,09/12/2025,FOO242
+conserve van roosen,,preserve of roses,http://snomed.info/id/227595000,,flower,,,,,,,11/12/2025,FOO149
+cornoelje,kornoelje,dogwood,,,,,,,,,,20/10/2025,FOO1223
+cotteletten,,,,,,,,,,,,05/02/2026,FOO1651
+coude sause,,,,,,,,saus,,koud,,07/10/2025,FOO1110
+couli,,,,,,,,,,,,05/02/2026,FOO1652
+cruyden,,,,,,,,,,,,07/10/2025,FOO1105
+dadel,"dadels, daadelen, daadel, dadelen",,,,,,,,,,,05/02/2026,FOO1655
+de ergste wijn,den ergsten wyn,,,,,,,wijn,,ergste,,09/07/2025,FOO508
+deeg,,dough,,pasta,,,,,,,,14/10/2025,FOO1192
+dilzaad,,dill seed,,,,,,,,,,11/12/2025,FOO993
+dooier,"doderen, dooiers, dooiren, dooyer, dooyers, dooyeren, doyeren, doyers, doyren, eyerdooyren, doyer",,,,,,,,,,,06/02/2026,FOO1656
+droge wijnazijn,droge wynazyn,,,,,,,wijnazijn,,droog,,09/07/2025,FOO510
+drooge confituren,,dry jams,http://purl.obolibrary.org/obo/FOODON_03305304,,fruit,,,,,,,11/12/2025,FOO184
+drooge vruchten,drooghe vruchten,dried fruit,http://snomed.info/id/227449005,,fruit,,,,,droog,"drogen,in de zon drogen,""langzaam laaten droogen in een Bakkers oven, na dat het brood er uitgenoomen is""",08/12/2025,FOO151
+drossieren,,,,,sauce,"een gekruide saus, waarbij de in vleesnat gekookte kruiden\
+vermengd worden met spek, azijn en wijn, om samen met het gevogelte te laten\
+inkoken.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1038
+druif,"druiven, druyven, druyf",,,,,,,,,,,05/02/2026,FOO1657
+druiventrossen,trosse-druiven,grape bunches,http://purl.obolibrary.org/obo/NCIT_C71982,,fruit,,,,,,,09/12/2025,FOO257
+duiven,duyven,,,,,,,,,,,07/10/2025,FOO1123
+edickloock,,,,,,loock met azijn,,knoflook,,,,07/10/2025,FOO1116
+een gruen saus,,,,,,,,saus,,groen,,07/10/2025,FOO1101
+eend,"endvogel, eendvogel, eenden, endvogels",duck,http://purl.obolibrary.org/obo/FOODON_03411316,,poultry,,,,,,,05/02/2026,FOO258
+ei,"eyer, eyeren, eier, eieren, eij, eijer, eijeren, ejeren, ey, eye",egg,http://purl.obolibrary.org/obo/FOODON_03400790,,poultry,,,,,,,05/02/2026,FOO2
+eiwit,eijwit,egg white,,,,,,ei,,,,05/02/2026,FOO696
+elft,elfste,,,,fish,een zeevis van het geslacht haring,Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO373
+ert,"erte, erten, erweten",,,,,,,,,,,05/02/2026,FOO1659
+ertnat,,,,,,,,ert,,,,05/02/2026,FOO1660
+erwt,erwten,pea,http://purl.obolibrary.org/obo/FOODON_03301300,,vegetable,,,,,,,11/12/2025,FOO302
+eyeren Lombaert,,,,,,"eieren op zijn Lombardisch (Italiaans); dit gerecht is\
+te zien als een voorloper van de zablagione, een Italiaans nagerecht dat bestaat\
+uit marsalawijn, gebonden met eidooiers en op smaak gebracht met suiker.",Een notabel boecxken van cokeryen,ei,,,,07/10/2025,FOO1039
+faisanten,,,,,,,,,,,,05/02/2026,FOO1662
+fazant,"faisant, faysanten",pheasant,http://purl.obolibrary.org/obo/NCIT_C73854,,poultry,,,,,,,09/12/2025,FOO259
+fijn poeder,fijn poedere,,,,,"specerijenmengsel. In Een nieuw\
+Zuidnederlands kookboek uit de vijftiende eeuw (ed. Braekman, p. 99, nr. 248),\
+vinden we een recept ervan: een pond witte gember, een vierendeel kaneel, een\
+ons kruidnagel, een vierendeel lange peper, nootmuskaat en een vierendeel verse\
+saffraan. Let op de middeleeuwse gewichtseenheden!",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1063
+fijn zout haring,fyn zout haring,,,,,,,haring,,,,20/08/2025,FOO728
+finen case,fynen case,,,,,"waarschijnlijk kaas die geschikt\
+is om stuk te wrijven, bijvoorbeeld oude kaas.",Een notabel boecxken van cokeryen,kaas,,,,07/10/2025,FOO1034
+flierazijn,"fleerazyn, fleerazijn",,,,,,,azijn,,,,09/07/2025,FOO501
+fockharinck,,,,,,,,haring,,,,12/12/2025,FOO1500
+foelie,"foely, foeylie, folie",mace; nutmeg,http://purl.obolibrary.org/obo/FOODON_00002061,,condiment,,,,,,,05/02/2026,FOO81
+forel,"truyten, forellen",trout,http://purl.obolibrary.org/obo/FOODON_03411258,,fish,,,,,,,08/12/2025,FOO155
+Frans sout,,,,,,,,zout,,,,10/12/2025,FOO1460
+frikkadel,"frikkadillen, frikadellen",,,,,,,,,,,05/02/2026,FOO386
+fruit,"fruiten, fruyt",,,,,,,,,,,05/02/2026,FOO1663
+gaffereyden,,fish guts,http://purl.obolibrary.org/obo/FOODON_03400803,,fish,"ingewanden, in het bijzonder lever en maag",Een notabel boecxken van cokeryen,,,,,08/12/2025,FOO135
+gaffereyden van vissen,,,,,,,,"vis,gaffereyden",,,,07/10/2025,FOO1161
+gaffereyen van de gans,,,,,,,,"gaffereyden,gans",,,,07/10/2025,FOO1103
+gal,,,,,,,,,,,,05/02/2026,FOO1665
+galanga,galigaen,,,,,,,,,,,05/02/2026,FOO1664
+galentijn,,fish or meat in jelly,http://purl.obolibrary.org/obo/FOODON_03400798,,sauce,"soort aspic, een gelei-achtige substantie die met een toegevoegd bindmiddel woodt gebonden, zoals broodkruim of vislijm (zie hoesblase), dus niet zoals bij een echte gelei zuiver door de bindkracht van vellen, botten of graten van de vis of her vlees die erin worden verwerkt. Het gerecht ontleent zijn naam niet aan de specerij galigaen, zoals wordt beweerd in recept 40, maar aan her Latijnse of Italiaanse woord ‘gelatina’, bevroren.",Een notabel boecxken van cokeryen,,,,,11/12/2025,FOO123
+gans,"ganzen, gansen",goose,http://purl.obolibrary.org/obo/FOODON_03411253,,poultry,,,,,,,09/12/2025,FOO253
+ganselsie,ghanselsie,,,,sauce,"oorspronkelijk een sausrecept voor een\
+ganzenschotel, maar later ook voor andere gerechten.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1041
+garfereyden,,,,,sauce,"naam van een saus met graan bij wildbraad of rundvlees.\
+Hierin worden hele granen en melk ververkt. Deze saus wordt bijgebonden met\
+eidooier en geelgekleurd met saffraan.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1040
+garnaal,"garnaat, garnat, garnalen, garnaalen",shrimp,http://purl.obolibrary.org/obo/FOODON_03411237,,seafood,,,,,,,08/12/2025,FOO159
+gebrokene [haring],,,,,,,,haring,,,,12/12/2025,FOO1506
+gedroogd vlees,,dried meat,,,meat,,,vleesch,,droog,,09/07/2025,FOO463
+gedroogde boonen,,dried beans,http://purl.obolibrary.org/obo/FOODON_00002752,,vegetable,,,boon,,droog,,11/12/2025,FOO283
+gedroogde vis,,dried fish,,,fish,,,vis,,droog,,09/07/2025,FOO466
+geel poeder,,yellow powder,,,,,,,,,,26/11/2025,FOO1421
+geeps,sneeper,,,,fish,,,,,,,07/07/2025,FOO364
+gefarceerde komkommers,,filled cucumbers,http://purl.obolibrary.org/obo/FOODON_03540670,,vegetable,,,komkommer,,gefarceerd,,11/12/2025,FOO284
+geit,"geiten, gheyten, geyte, geyten",,,,,,,,,,,05/02/2026,FOO1108
+gekapte snoek,snoek die gekapt is,chopped pike,http://purl.obolibrary.org/obo/FOODON_03307396,,fish,,,snoek,,gekapt,,11/12/2025,FOO265
+gekonfijte citroenen,geconfyte citroenen,candied citron,http://purl.obolibrary.org/obo/FOODON_03301790,,fruit,,,citroen,,gekonfijte,konfijten,09/12/2025,FOO235
+gekookte snijbonen,gekookte snybonen,boiled string beans,http://purl.obolibrary.org/obo/FOODON_03540599,,vegetable,,,snijboon,,gekookt,,08/12/2025,FOO194
+gelardeerde melk,melck ghelardeert,larded milk,http://purl.obolibrary.org/obo/FOODON_03542737,,dairy,,,melk,,gelardeerd,,08/12/2025,FOO130
+gelatine,,,,,,,,,,,,07/07/2025,FOO346
+gelei,"jeleye, jeleyen, yeleye, gelij, geley, geleij, gely, lil, gelatine, zeley",jelly,http://purl.obolibrary.org/obo/FOODON_03316265,,sauce,"gelei, in tegenstelling tot galentijn (zie aldaar), oorspronkelijk gemaakt zonder toegevoegd bindmiddel, louter met behulp van de bindkracht van vellen, graten, botten van het erin gekookte vis of vlees",Een notabel boecxken van cokeryen,,,,,11/12/2025,FOO108
+gelei [fruit],gely,fruit jelly,http://purl.obolibrary.org/obo/FOODON_03301811,,"fruit,preservative",,,,,,,11/12/2025,FOO185
+gelei buiten de vasten,,,,,,,,gelei,,buiten de vasten,,07/10/2025,FOO1099
+gember,"gimber, gengber, gengeber, gengheber, ghimber, ghimbere, ghimbers, ghymbere, gyneber",,,,,,,,,,,05/02/2026,FOO1165
+gengber,,ginger,,,herb,,,,,,,21/08/2025,FOO764
+gengeberpoeder,,,,,,,,gember,,,,05/02/2026,FOO1669
+gepekeld ossevlees,,marinated beef,,,,,,ossenvlees,,gepekeld,,11/12/2025,FOO498
+gepekeld varkensvlees,,marinated pork meat,,,meat,,,varkensvlees,,gepekeld,,11/12/2025,FOO496
+gerookt ossevlees,,smoked beef,,,,,,ossenvlees,,gerookt,,11/12/2025,FOO499
+gerookt varkensvlees,,smoked pork meat,,,,,,varkensvlees,,gerookt,,11/12/2025,FOO497
+gerookte vis,,smoked fish,,,fish,,,vis,,gerookt,,11/12/2025,FOO465
+gerst,"garst, gierst",,,,,,,,,,,05/02/2026,FOO1666
+gersten brood,,,,,grain,,,brood,,,,10/11/2025,FOO1324
+geschoten haring,gescoten harinck,,,,,,,haring,,,,12/12/2025,FOO1504
+gesuikerde amandelen,gezuikerde amandelen,candied almonds,http://purl.obolibrary.org/obo/FOODON_03000218 http://purl.obolibrary.org/obo/FOODON_03541410,,nut,,,amandel,,gesuikerde,,09/12/2025,FOO247
+gevogelte,,poultry,http://purl.obolibrary.org/obo/FOODON_00004298,,poultry,,,,,,,11/12/2025,FOO287
+gezouten campernoele,ghesouten campernoelien,common field mushroom,http://purl.obolibrary.org/obo/FOODON_03412023,,mushroom,een soort paddestoel,,campernoellien,,gezouten,,05/02/2026,FOO150
+gezouten gans,,,,,,,,gans,,gezouten,,07/07/2025,FOO342
+gezouten haring,,,,,fish,,,haring,,gezouten,,11/09/2025,FOO861
+gezouten paling,ghesouten palinck,salted eel,http://purl.obolibrary.org/obo/FOODON_00001826 http://purl.obolibrary.org/obo/FOODON_03460173,,fish,,,paling,,gezouten,,08/12/2025,FOO113
+gezouten rundvlees,ghesouten ryndvleessche,salted beef,http://purl.obolibrary.org/obo/FOODON_02000403 http://purl.obolibrary.org/obo/FOODON_03460173,,meat,,,rundvlees,,gezouten,,08/12/2025,FOO125
+gezouten vis,"ghesouten visch, zoute-visch",salted fish,http://purl.obolibrary.org/obo/FOODON_03460173 FOODON:03470139 http://purl.obolibrary.org/obo/FOODON_03400803,,fish,,,vis,,gezouten,,08/12/2025,FOO115
+gezouten vlees,,,,,,,,vleesch,,gezouten,,07/07/2025,FOO343
+"gezouten vlees, dat al te lang in het zout gelegen heeft",gezoute vleesch,salted meat,http://purl.obolibrary.org/obo/FOODON_03400279,,meat,,,vleesch,,"gezouten,al te lang in het zout gelegen",,09/12/2025,FOO260
+gharneye,,,,,sauce,"naam van een graansaus, een tarwebrij met melk. Zie ook: garfereyden.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1042
+ghecloven nonnen,,,,,,gevulde eieren,,,,,,07/10/2025,FOO1124
+ghedopte eyeren,,,,,,,,ei,,ghedopte,,07/10/2025,FOO1162
+ghereurt eyeren,,,,,,,,ei,,ghereurt,,07/10/2025,FOO1164
+goed grof zout,,,,,,,,,,,,12/09/2025,FOO894
+goed klein zout,,,,,,,,,,,,12/09/2025,FOO895
+goed wit zout,,,,,,,,,,,,12/09/2025,FOO897
+goed zout,,,,,,,,,,,,12/09/2025,FOO893
+"goede loflicken ende stercken peeckel, daer eenen harinck op driven mach",,,,,,,,pekel,,,,12/12/2025,FOO1502
+goede sause,,,,,,,,saus,,goed,,07/10/2025,FOO1120
+goede scarpen pekel,,,,,,,,pekel,,,,12/12/2025,FOO1489
+goede wijnazijn,goede wynazyn,,,,,,,wijnazijn,,goed,,10/07/2025,FOO529
+gom,,,,,,,,,,,,14/10/2025,FOO1191
+gort,,,,,,,,,,,,05/02/2026,FOO1671
+goud vis,,,,,fish,,,,,,,07/07/2025,FOO375
+Goud-peppelingen,,,,,,,,appel,,,,15/09/2025,FOO932
+goudsbloemen,,,,,,,,,,,,05/02/2026,FOO1672
+gouwieren,,,,,,"een kaasgebak, tijdens de 15de eeuw in heel Frankrijk en vooral in Vlaanderen zeer geliefd.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1043
+grana paradisi,,,,,,"paradijskorrel of grein. Meleguettapeper uit West-Afrika,\
+Aframonum species K. Schum., ook granum paradisiacum of paradijskorrel\
+genoemd, omdat men meende dat daze uit het paradijs afkomstig was. Later\
+schakelde men over op de geuriger en minder scherpe Aziatische variant\
+kardemom, Elettaria cardamomum (L.) Maton.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1044
+griet,grieten,brill,http://purl.obolibrary.org/obo/FOODON_03542343,,fish,,,,,,,08/12/2025,FOO177
+groene noten,groen noten,unripe walnuts,http://purl.obolibrary.org/obo/FOODON_03541166,,nut,,,,,,,08/12/2025,FOO148
+groene pruimen,,green plum,,,,,,pruim,,groen,,11/12/2025,FOO323
+groenerwten,,,,,vegetable,,,,,,,09/12/2025,FOO313
+groente,groenten,,,,,,,,,,,05/02/2026,FOO1673
+grof zout,,,,,,,,,,,,12/09/2025,FOO896
+grondel,"grundels, grondele, grondelen",,,,fish,,,,,,,07/07/2025,FOO317
+grote baars,groote baars,large bass,http://purl.obolibrary.org/obo/FOODON_03412180,,fish,,,baars,,groot,,11/12/2025,FOO267
+gruen loock,,,,,,,,knoflook,,groen,,07/10/2025,FOO1119
+gruenen rintvleesche,vers rundvlees,,,,,,,rundvlees,,vers,,07/10/2025,FOO1115
+haanekammen,hanekammen,,,,,,,,,,,05/02/2026,FOO1674
+haas,"hazen, haesen, haazen, hase, hasen",,,,,,,,,,,05/02/2026,FOO1139
+ham,hammen,ham,http://purl.obolibrary.org/obo/FOODON_00005591,,meat,,,,,,,08/12/2025,FOO165
+ham van vis,ham van visch,ham of fish,http://purl.obolibrary.org/obo/FOODON_03315173,,fish,,,"vis,ham",,,,09/12/2025,FOO261
+hamele,"hamelenhersten, hamelenvleessce, hamelenvleessche, hamel, hamelen",,,,meat,"hamel, bouten of vlees van een hamel, een gesneden\
+mannelijk schaap.",Een notabel boecxken van cokeryen,,,,,05/02/2026,FOO1045
+harecot,,,,,,"stoofpot van schapevlees. Vergelijk ‘haricot’ of ‘halicot de\
+mouton’. Het woord is afkomstig van het Franse halicoter: in kleine stukken\
+snijden en heeft niets te maken met haricot = boon.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1046
+haring,"haaringe, haaring, harinck, haringhe",herring,http://purl.obolibrary.org/obo/FOODON_03411414,Clupea harengus,fish,,,,,,,10/12/2025,FOO34
+hart,"harts, harte",,,,,,,,,,,05/02/2026,FOO1676
+heilbot,"elebot, heylbot",halibut,http://purl.obolibrary.org/obo/FOODON_03411532,,fish,,,,,,,08/12/2025,FOO132
+herde case,,,,,,extra belegen volvette kaas die nog smedig is.,Een notabel boecxken van cokeryen,kaas,,,,07/10/2025,FOO1035
+herenboontjes,"heerenboontjes, heeren-boontjes",,,,vegetable,,,,,,,09/12/2025,FOO308
+hersens,"harssens, hersenen, herssenen, herssens",,,,,,,,,,,05/02/2026,FOO1675
+hert,"herten, herte",,,,,,,,,,,05/02/2026,FOO1141
+heylich water,,,,,sauce,"naam van een saus bij snoek. Hier is het een\
+zoet-zure gekruide saus, gebonden met lever van snoek. Deze naam is uit het\
+Frans vertaald: eaue benoiste. De betekenis van ‘heylich’ is ons in dit verband\
+niet bekend.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1090
+hippocras,"ipocras, ypocras",mulled wine,http://purl.obolibrary.org/obo/FOODON_03543360,,alcoholic beverage,"witte of rode kruidenwijn, waarin behalve suiker, vooral veel kaneel, gember, kruidnagel, en foelie worden meegekookt",Een notabel boecxken van cokeryen,,,,,08/12/2025,FOO137
+hoender,"hoenderen, hoendren, hoenders",,,,,,,,,,,05/02/2026,FOO344
+hoesblase,,,,,,"vislijm, gebruikt als gelatine-achtig bindmiddel.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1047
+hom,hommen,,,,,,,,,,,07/07/2025,FOO387
+honing,honich,honey,,,,,,,,,,05/02/2026,FOO927
+hoofdvlees,"hooftvleesch, hoofd, hoofden, hoofdstuk, hooft",main meat or meat from the head of the animal,http://purl.obolibrary.org/obo/FOODON_03400150,,meat,,,,,,,05/02/2026,FOO161
+hooftharinck,,,,,,,,haring,,,,12/12/2025,FOO1509
+hoorn,,,,,,,,,,,,05/02/2026,FOO1677
+hop,,hops,http://purl.obolibrary.org/obo/FOODON_00003800,,grain,,,,,,,11/12/2025,FOO300
+huid,"huyt, huyd",,,,,,,,,,,05/02/2026,FOO1678
+hutspot,"huspot, hussepot",,,,,,,,,,,05/02/2026,FOO333
+hutspot van steur,,,,,,,,"steur,hutspot",,,,07/07/2025,FOO334
+huysenblas,,,,,,,,,,,,05/02/2026,FOO1679
+iele haring,ijdelen,,,,fish,,,haring,,,,12/12/2025,FOO898
+ijlge de Maijs sout,Ylge de Mays zout,,,,,fijn maaszout?,,zout,,,,07/01/2026,FOO1464
+ingelegen aspergiebonen,,asparagus bean marinated,http://purl.obolibrary.org/obo/FOODON_00002773,,vegetable,,,aspergeboon,,ingelegd,,11/12/2025,FOO279
+ingelegen hop,,marinated hops,http://purl.obolibrary.org/obo/FOODON_00003800 http://purl.obolibrary.org/obo/FOODON_03540943,,grain,,,hop,,ingelegd,,11/12/2025,FOO301
+ingelegen kroppen,,,,,vegetable,,,krop,,ingelegd,,09/12/2025,FOO298
+ingelegen steelmoes,,,,,,,,steelmoes,,ingelegd,,04/07/2025,FOO281
+Jacobharing,,,,,fish,,,haring,,,,11/09/2025,FOO860
+jenever,genever,,,,,,,,,,,05/02/2026,FOO1667
+jenever-besien,,juniper berries,,,,,,,,,,10/11/2025,FOO1321
+Jespi,,,,,,een met eidooiers gebonden saus bij gevogelte.,Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1048
+jus,"jeu, sjeu",,,,,,,,,,,05/02/2026,FOO1680
+kaas,"caes, case, kaasjes, kase, kese",cheese,,caseum,,,,,,,,05/02/2026,FOO328
+kabeljauw,"cabillauwe, kabbeljaauw, cabeliau",cod,http://purl.obolibrary.org/obo/FOODON_03542346,,fish,,,,,,,08/12/2025,FOO128
+kakebeenen,,,,,,,,been,,,,05/02/2026,FOO1681
+kalf,"calf, calfs, calvers, kalfs, kalveren",,,,,,,,,,,05/02/2026,FOO1640
+kalfs-bonk,,veal bone,,,,,,"bonk,kalf",,,,05/02/2026,FOO763
+kalfsborst,,,,,,,,kalf,,,,05/02/2026,FOO1682
+kalfsgehakt,,,,,,,,kalf,,,,05/02/2026,FOO1683
+kalfsnat,,,,,,,,kalf,,,,05/02/2026,FOO1684
+kalfspooten,,,,,,,,kalf,,,,05/02/2026,FOO1685
+kalfsvlees,"calfsvleessche, kalfs-vlees, calfvleesch, kalfsvleesch",calf meat,http://purl.obolibrary.org/obo/FOODON_03541917,,meat,,,kalf,,,,05/02/2026,FOO131
+kalfsvoeten,,,,,,,,kalf,,,,05/02/2026,FOO1686
+kalkoen,,turkey,http://purl.obolibrary.org/obo/FOODON_02020418,,meat,,,,,,,08/12/2025,FOO157
+kandeel,,egg liqueur,http://purl.obolibrary.org/obo/FOODON_03304843,,alcoholic beverage,,,,,,,11/12/2025,FOO186
+kaneel,,cinnamon,,,condiment,,,,,,,18/08/2025,FOO661
+kapoen,"cappuynen, capuinen, capunen, capuyn, capuynen, capoen, kapoenen",capon,http://purl.obolibrary.org/obo/FOODON_03411711,,poultry,gesneden en vetgemeste haan,Een notabel boecxken van cokeryen,,,,,05/02/2026,FOO126
+kappertjes,kappers,Capers,,,,,,,,,"inleggen [azijn],inleggen",05/02/2026,FOO1467
+karbonade,,,,,,,,,,,,05/02/2026,FOO1687
+karper,"carper, carpers, karpers",carp,http://purl.obolibrary.org/obo/FOODON_03412617,,fish,,,,,,,05/02/2026,FOO78
+kars,karssen,,,,,,,,,,,07/07/2025,FOO312
+karwey,,,,,,,,,,,,05/02/2026,FOO1688
+kastanje,"kastanien, kastanjes",chestnut,,,,,,,,,,05/02/2026,FOO431
+kaviaar,"kaveiaar, kavejaar, kavijaar",caviar,http://purl.obolibrary.org/obo/FOODON_03301080,,fish,,,,,,,11/12/2025,FOO190
+kers,kerssen,,,,,,,,,,,07/07/2025,FOO320
+kervel,,,,,,,,,,,,05/02/2026,FOO1689
+kieckenpasteyen,,,,,,,,"pastei,kieken",,,,07/10/2025,FOO1127
+kieken,"kieckenen, kiekenen, kiecken, kiekens",,,,,,,,,,,05/02/2026,FOO1095
+kieuwen,,,,,,,,,,,,05/02/2026,FOO1690
+kievits eijeren,,lapwing eggs,,,,,,ei,,,,19/08/2025,FOO700
+kimmeneyde,"kimmeneye, kimmeneyen, kimmeneye","sweet and sour, cumin-based sauce",http://purl.obolibrary.org/obo/FOODON_03311872 http://purl.obolibrary.org/obo/FOODON_03544116,,sauce,"een zoet-zure, met broodkruim gebonden en met hard gekookte eidooiers gevulde saus, die zijn naam ontleent aan de komijn waarmee deze is gekruid. In de regel wordt er ook saffraan aan toegevoegd",Een notabel boecxken van cokeryen,,,,,11/12/2025,FOO106
+kimmeneyen binnen de vasten,,,,,,,,kimmeneyde,,binnen de vasten,,07/10/2025,FOO1096
+klein zout,cleyn sout,,,,,,,,,,,10/12/2025,FOO868
+kleine komkommertjes,agurkjes,"gherkins, small cucumbers",http://purl.obolibrary.org/obo/FOODON_03316563,,vegetable,,,komkommer,,klein,,08/12/2025,FOO195
+klipzout,,,,,,,,zout,,,,07/01/2026,FOO1586
+klokhuizen,,,,,,,,,,,,05/02/2026,FOO1692
+knoedels,,,,,,,,,,,,05/02/2026,FOO1693
+knoflook,"loock, look",,,,,knoflooksaus,,,,,,05/02/2026,FOO1114
+knollen,,,,,,,,,,,,05/02/2026,FOO1694
+knorhaan,knorhanen,,,,fish,,,,,,,07/07/2025,FOO381
+knyckharinck van den gaylycxte harinck,,,,,,,,haring,,,,12/12/2025,FOO1508
+koe-vleesch,"koe, koeye",cow meat,,,meat,,,vleesch,,,,05/02/2026,FOO761
+koek,"koekje, koekjes, koekjens, coeck, coecxkens, koeke, koeken",cookie?,http://purl.obolibrary.org/obo/FOODON_03301585,,bakery,,,,,,,05/02/2026,FOO240
+koffie,koffy,,,,,,,,,,,05/02/2026,FOO1695
+komkommer,"agurk, concommers, comcommers, komkommers, konkommers",cucumber,http://purl.obolibrary.org/obo/FOODON_00001793,,vegetable,,,,,,,27/11/2025,FOO7
+konijnen,"conijnnen, coninen, canijn, conijn, konyn, onunen",,,,,,,,,,,05/02/2026,FOO1107
+kool,"coolen, koolen",,,,,,,,,,,05/02/2026,FOO340
+korent,"corenten, corinten, korenten",,,,,,,,,,,05/02/2026,FOO1196
+korfharing,korfharinck,,,,,,,haring,,,,12/12/2025,FOO1496
+koriander,coriander,coriander,,,,,,,,,,15/09/2025,FOO935
+korrels,,,,,,,,,,,,05/02/2026,FOO1696
+korst,korsten,,,,,,,,,,,05/02/2026,FOO1697
+krab,"krabben, crabben",crab,http://purl.obolibrary.org/obo/FOODON_02021446,,seafood,,,,,,,08/12/2025,FOO171
+krakelingen,,,,,,,,,,,,05/02/2026,FOO1698
+kreeft,"creften, kreeften",lobster,http://purl.obolibrary.org/obo/FOODON_03411505,,fish,,,,,,,08/12/2025,FOO116
+kriecken,,,,,,,,,,,,05/02/2026,FOO1699
+krijt,,chalk,,,,,,,,,,10/11/2025,FOO1326
+krop,kroppen,head of lettuce,http://purl.obolibrary.org/obo/FOODON_03000239,,vegetable,,,,,,,09/12/2025,FOO196
+kruid,"cruyt, cruyts, kruiden, kruyd, kruyden, kruiderijen, kruyt",,,,,kruidnagel en kardemom,Een notabel boecxken van cokeryen,,,,,05/02/2026,FOO1037
+kruidnagel,"kruidnagelen, kruidnagels, kruydnagelen, kruytnagelen, nagel, nagels, nagelen, naghelen",clove,http://purl.obolibrary.org/obo/FOODON_00003793,,condiment,,,,,,,05/02/2026,FOO595
+kruim,"kruimen, cruym, cruyme, cruymen, cruymken, kruym",,,,,,,,,,,05/02/2026,FOO1653
+kruisbes,"kruisbezien, kruisbessen",gooseberry,http://purl.obolibrary.org/obo/FOODON_00003543,,fruit,,,,,,,11/12/2025,FOO303
+kruisbessen,kruysbessen,,,,,,,,,,,05/02/2026,FOO1700
+kruysmunt,,,,,,,,,,,,05/02/2026,FOO1701
+kuijtsich haring,"kuitsieck, kietsieck",,,,,,,haring,,,,12/12/2025,FOO1499
+kuit,"roghe, roge, kuyt",roe,http://purl.obolibrary.org/obo/FOODON_03305576,,fish,viskuit,,,,,,08/12/2025,FOO154
+kwee,kweepeer,quince,,,,,,,,,,15/09/2025,FOO926
+kwee-sap,,quince juice,,,,,,"sap,kwee",,,,15/09/2025,FOO928
+kweemoes,quecruyt,quince mousse,http://purl.obolibrary.org/obo/FOODON_03302976 http://purl.obolibrary.org/obo/FOODON_03315574,,fruit,,,,,,,08/12/2025,FOO138
+kweepeer,"quee-peeren, kweeperen, queen, queden, quee, queepeeren",quince,http://purl.obolibrary.org/obo/FOODON_00003724,,fruit,,,,,,,05/02/2026,FOO200
+labberdaan,"aberdane, laberdaan",Aberdeen fish,,,fish,gezouten kabeljouw,Een notabel boecxken van cokeryen,kabeljauw,,gezouten,,07/07/2025,FOO103
+lam,lams,,,,,,,,,,,05/02/2026,FOO1702
+lamprei,"lampreye, lampreyen, prik, negenoog, prick, pricken, lampret, lamprey",lamprey,http://purl.obolibrary.org/obo/FOODON_03414133,,fish,"prik of negenoog, waarvan drie inheemse\
+soorten bestaan: de rivierlamprei, de beek- of zandprik en de zeelamprei.",Een notabel boecxken van cokeryen,,,,,08/12/2025,FOO119
+lamspootjens,,,,,,,,lam,,,,05/02/2026,FOO1703
+laurier,laurierbladen,laurel,http://purl.obolibrary.org/obo/FOODON_00003804,,condiment,,,,,,,27/11/2025,FOO82
+lauwrier,"lauwrierbladeren, laurierbladeren, lauwrierbladen",,,,,,,,,,,06/02/2026,FOO1705
+lecfriten,,,,,,"plat gebak van geraspte kaas, eidooier en suiker. Het woord is\
+afgeleid van het Franse lèche = plakje, schijfje en frite = gebakken.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1049
+leeuwercken,"leeuwerikken, leeuwrikken",,,,,,,,,,,05/02/2026,FOO1102
+lenden,lendenen,,,,,,,,,,,05/02/2026,FOO1706
+lever,"levere, leveren, levers",,,,,,,,,,,05/02/2026,FOO1707
+liefcoecken,,,,,,lebkucken,,,,,,07/10/2025,FOO1122
+limoen,"limoenen, lamoen, lamoenen, lymoen, lymoenen",,,,,,,,,,,05/02/2026,FOO1704
+limoensap,limoensop,,,,,,,limoen,,,,05/02/2026,FOO1710
+limoenschil,limoenschillen,,,,,,,limoen,,,,05/02/2026,FOO1711
+limonade,limoenade,limonade,http://purl.obolibrary.org/obo/FOODON_03301630,,fruit,,,,,,,11/12/2025,FOO187
+liqueur,,liquor,,,alcoholic beverage,,,,,,,19/08/2025,FOO697
+Lissabons zout,lisseboensout,,,,,,,zout,,,,07/01/2026,FOO1519
+Lombaertspoedere,,,,,,"Italiaans kruidenmengsel van onbekende\
+samenstelling, hier gebruikt in roffioelen van wermoese. Zie aldaar.\
+loocke (24): knoflook of knoflooksaus.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1050
+lysters,,,,,,,,,,,,05/02/2026,FOO1712
+maag,,,,,,,,,,,,05/02/2026,FOO1713
+maatjesharing,metzginsherink,,,,fish,,,haring,,,,12/12/2025,FOO862
+makreel,,mackerel,http://purl.obolibrary.org/obo/FOODON_03411043,,fish,,,,,,,08/12/2025,FOO178
+malveseye,"malvesey, malvezey",,,,,,,,,,,05/02/2026,FOO1715
+mandrice,,,,,sauce,"saus bij kip, met bouillon als basis.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1054
+marjolein,"mariolein, maggioleyn, majoleyn, margeleyn",,,,,,,,,,,05/02/2026,FOO1714
+marmelade,marmeladen,marmelade,http://purl.obolibrary.org/obo/FOODON_03306377,,fruit,,,,,,,08/12/2025,FOO145
+mede,,mead,http://purl.obolibrary.org/obo/FOODON_03307306,,alcoholic beverage,,,,,,,08/12/2025,FOO188
+meel,,flour,,,,,,,,,,14/10/2025,FOO1197
+meelsuckere,"meelsuycker, meelsuyckere",,,,,"suiker die afkomstig was van gebroken en vervolgens fijngemaakte suikerbroden.\
+Vgl. poedersuiker. Zie ook: brootsuycker.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1055
+meer-braassem,,,,,,,,brasem,,,,07/07/2025,FOO372
+meerzwijn,"merswijn, bruinvisch, bruinvis, zeevarken, meerswijn",porpoise,http://purl.obolibrary.org/obo/FOODON_02022063,,fish,,,,,,,08/12/2025,FOO118
+melk,"melck, melc, melcke, melckx",milk,http://purl.obolibrary.org/obo/FOODON_03400779,lac,dairy,,,,,,,05/02/2026,FOO1
+merels,merlaens,,,,,,,,,,,07/10/2025,FOO1130
+merg,"merch, merghe, merge",,,,,,,,,,,07/10/2025,FOO1143
+meulenaar,,,,,fish,,,,,,,07/07/2025,FOO377
+mispel,,medlar fruit,,,fruit,,,,,,,20/10/2025,FOO1222
+mocloock,motlook,,,,sauce,"saus met knoflook en salie die bij labberdaan gegeven werd in\
+de vastentijd. In Eenen nyeuwen coock boeck (ed. Cockx-Indestege, p. 167, nr.\
+VIII 54) heet een overeenkomstig gerecht ‘motlook’. De betekenis van moc-\
+of mot- is onduidelijk.",Een notabel boecxken van cokeryen,knoflook,,,,07/10/2025,FOO1056
+moerbes,moerbezien,,,,,,,,,,,07/07/2025,FOO326
+moerteroel,moertroel,,,,,"soort brouwet. (ragoût) met varkens- of\
+rundvlees en gevogelte.",Een notabel boecxken van cokeryen,bruwet,,,,07/10/2025,FOO1057
+moes,warmoes,,,,,,,,,,,05/02/2026,FOO1195
+moeskruid,"moeskruiden, moeskruyd, moeskruyden",,,,,,,,,,,05/02/2026,FOO1716
+mol,,,,,,,,,,,,05/02/2026,FOO1717
+morel,"moerel, moerellen, morellen, moerilles, moreljes",sour cherry,http://purl.obolibrary.org/obo/FOODON_00003534,,fruit,soort van zure kers,,,,,,05/02/2026,FOO197
+morreharinck,,,,,,,,haring,,,,12/12/2025,FOO1501
+morwe caes,,,,,,,,kaas,,morwe,,07/10/2025,FOO1154
+mosselen,,mussels,http://purl.obolibrary.org/obo/FOODON_03542534,,seafood,,,,,,,09/12/2025,FOO203
+most,,must,,,,grape juice before it becomes wine,,,,,,15/09/2025,FOO938
+mostacciolen,,,,,,,,,,,,05/02/2026,FOO1719
+mosterdsaus,mostaartsaus,,,,,,,,,,,05/02/2026,FOO1718
+mostert,"mostaart, mosterd",mustard,http://purl.obolibrary.org/obo/FOODON_03412069,,condiment,,,,,,,05/02/2026,FOO76
+mout,,,,,,,,,,,,10/11/2025,FOO1329
+moutwijn,,,,,alcoholic beverage,,,,,,,10/11/2025,FOO1322
+munt,munte,,,,,,,,,,,05/02/2026,FOO1720
+muscus,muskes,,,,,,,,,,,05/02/2026,FOO1721
+mussen,musschen,,,,,,,,,,,07/10/2025,FOO1132
+myram,,,,,,,,,,,,05/02/2026,FOO1722
+nachtgamelen harinck,"nachtgamel harinck, nachtgalle, nachtgave harinck, nachtgaef, nachtghaemharinck, harinck zonder nacht",,,,,,,haring,,,,12/12/2025,FOO1487
+nagelgruis,,,,,,,,,,,,15/09/2025,FOO942
+nagelpoeder,kruidnagelpoeder,,,,,,,kruidnagel,,,,05/02/2026,FOO1723
+nier,"nieren, nierstuk",,,,,,,,,,,05/02/2026,FOO1724
+niervet,,,,,,,,nier,,,,05/02/2026,FOO1725
+noot,"noten, nooten",nut,http://purl.obolibrary.org/obo/FOODON_03303171,,nut,,,,,,,09/12/2025,FOO198
+nootloock,,,,,,loock met nootmuskaat,,,,,,07/10/2025,FOO1117
+nootmuskaat,"nootemuscaat, nootemuskaat, nootenmuscaat, notemuskaat, notenmuscaat, notenmuscaten, notemuscaat, notemuscaten",nutmeg,,,condiment,,,,,,,06/02/2026,FOO768
+oblien,oubliën,,,,,"zeer dunne ronde wafeltjes waarin kaneel; van oudsher\
+een nieuwjaarsgebak.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1058
+oester,oesters,oyster,http://purl.obolibrary.org/obo/FOODON_03411224,,seafood,,,,,,,06/02/2026,FOO170
+Olderdoms sout,,,,,,,,zout,,,,10/12/2025,FOO1458
+olie,"oly, olye",,,,,,,,,,,05/02/2026,FOO1727
+oliekoek,"oliekoeken, olykoeken, olykoek",,,,,,,,,,,05/02/2026,FOO1728
+olijf,"olijven, olyven",,,,,,,,,,,05/02/2026,FOO1726
+ombequaem groff sout,,,,,,,,zout,,,,07/01/2026,FOO1585
+onbequaem sout,onbekwaam zout,,,,,,,zout,,,,10/12/2025,FOO1457
+ongezouten vis,,unsalted fish,http://purl.obolibrary.org/obo/FOODON_03400803,,fish,,,vis,,ongezouten,,08/12/2025,FOO134
+oog,"oogen, ogen",,,,,,,,,,,05/02/2026,FOO1729
+oranje,"orange, oranien, oranjeappelen, aranje, arangeappelen, aranien",orange,,,fruit,,,,,,,05/02/2026,FOO1189
+oranje snippels,oranjesnippers,orange peel,,,fruit,,,oranje,,,,05/02/2026,FOO1190
+oranjebloesem,oranje-bloesem,orange-blossom,http://purl.obolibrary.org/obo/FOODON_03411339,,flower,,,,,,,09/12/2025,FOO245
+oranjeschil,oranjeschillen,,,,,,,oranje,,,,05/02/2026,FOO1730
+orego,,,,,,,,,,,,06/02/2026,FOO1816
+os,"osse, ossen",,,,,,,,,,,05/02/2026,FOO1731
+osse-pekel,,brine for beef,http://purl.obolibrary.org/obo/FOODON_03302715,,sauce,,,,,,,11/12/2025,FOO163
+ossenvlees,"osse vleesch, ossen-vleesch, osse-vleesch, ossevlees, ossenvleesch",ox beef,http://purl.obolibrary.org/obo/FOODON_03541916,,meat,,,,,,,05/02/2026,FOO166
+ossenworst,osse-worst,ox sausage (beef sausage),http://purl.obolibrary.org/obo/FOODON_00002958,,meat,,,worst,,,,11/12/2025,FOO276
+ossevet,,,,,,,,os,,,,05/02/2026,FOO1732
+oud bier,,old beer,,,alcoholic beverage,,,bier,,,,28/10/2025,FOO1290
+paardenmelk,,horse milk,,lac equinus,dairy,,,melk,,,,17/07/2025,FOO564
+paddestoel,paddestoelen,,,,,,,,,,,05/02/2026,FOO1733
+paeschpasteien,,,,,,,,pastei,,,,07/10/2025,FOO1145
+palinckpasteyen,,,,,,,,"paling,pastei",,,,07/10/2025,FOO1146
+paling,"palinck, palinc, palynck, palinghen, ael, paaling, aal, eel",eel,http://purl.obolibrary.org/obo/FOODON_03411278,,fish,,,,,,,05/02/2026,FOO112
+pameie,pameye,,,,,soort gekruide appelmoes.,Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1059
+pan-aal,,,,,fish,,,paling,,,,07/07/2025,FOO370
+panckoecken,"pannenkoeken, pannekoek, pannekoeken",,,,,,,,,,,05/02/2026,FOO1156
+pappe,pap,,,,,,,,Jespi,,,05/02/2026,FOO1112
+pareye,pareysoppen,,,,,"erwtenpuree. De combinatie erwten met brood in één maaltijd levert een goed eiwit op, dat het hoogwaardige\
+dierlijk eiwit kan vervangen. Zie ook: puereie.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1060
+parmesaan,parmesaen,,,,,,,,,,,05/02/2026,FOO1734
+pastei,"pastey, pasteye, pasteykens, pasteyen, pasteytjes, pasty, pastyen",,,,,,,,,,,05/02/2026,FOO337
+pasteye van merghe,,,,,,,,"pastei,merg",,,,07/10/2025,FOO1144
+pasteyen van brasemen,,,,,,,,"brasem,pastei",,,,07/10/2025,FOO1150
+pasteyen van calfvleessche,,,,,,,,"kalfsvlees,pastei",,,,07/10/2025,FOO1128
+pasteyen van duyven,,,,,,,,"pastei,duiven",,,,07/10/2025,FOO1129
+pasteyen van elebot,,,,,,,,"heilbot,pastei",,,,07/10/2025,FOO1147
+pasteyen van gansen,,,,,,,,"gans,pastei",,,,07/10/2025,FOO1136
+pasteyen van hasen,,,,,,,,"pastei,haas",,,,07/10/2025,FOO1140
+pasteyen van herten,,,,,,,,"pastei,hert",,,,07/10/2025,FOO1142
+pasteyen van merlaens,,,,,,,,"pastei,merels",,,,07/10/2025,FOO1131
+pasteyen van musschen,,,,,,,,"pastei,mussen",,,,07/10/2025,FOO1133
+pasteyen van pertrisen,,,,,,,,"pastei,pertrisen",,,,07/10/2025,FOO1137
+pasteyen van rosetten,,,,,,,,"pastei,rosetten",,,,07/10/2025,FOO1148
+pasteyen van salme,,,,,,,,"zalm,pastei",,,,07/10/2025,FOO1151
+pasteyen van wilden entvoghelen,,,,,,,,"pastei,wilde entvoghelen",,,,07/10/2025,FOO1135
+pauwen,,,,,,,,,,,,07/10/2025,FOO1160
+paveraet,,,,,,"een soort pepersaus. In het woord is het Franse poivre te\
+herkennen (voor de herkomst zie Jansen-Sieben, 1978, p. 525).",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1061
+peer,"peeren, peren",pear,http://purl.obolibrary.org/obo/FOODON_00003041,,fruit,,,,,,,05/02/2026,FOO144
+pekel,,brine,http://purl.obolibrary.org/obo/FOODON_03302715,,preservative,,,,,,,27/11/2025,FOO74
+pekel [mosterdsaus],pekele,mustard brine,http://purl.obolibrary.org/obo/FOODON_03302715 http://purl.obolibrary.org/obo/FOODON_03304110,,preservative,mosterdsaus,Een notabel boecxken van cokeryen,,,,,11/12/2025,FOO127
+pekel-komkommers,,cucumbers in brine,http://purl.obolibrary.org/obo/FOODON_00003005,,vegetable,,,komkommer,,,,11/12/2025,FOO305
+pekelharing,"pekelharinck, pekel-haring",,,,fish,,,haring,,,,07/07/2025,FOO336
+pens,,,,,,,,,,,,05/02/2026,FOO1735
+peper,pepers,peppercorn,http://purl.obolibrary.org/obo/FOODON_03310070,,condiment,,,,,,,05/02/2026,FOO79
+peper,"bruyn peper, swert peper, pepere",,,,,"wintersaus bij vlees- en visgerechten, bereid uit vleesnat of wijn,\
+gebonden met donkerbruin geroosterd broodkruim en gekruid met verscheidene\
+specerijen. In geen van deze recepten wordt echter peper als specerij genoemd.\
+In recept 158 wordt vermeld dat men in de winter een pepersaus geeft en in de\
+zomer subelette. Zie aldaar.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1062
+peperpoeder,,,,,,,,,,,,05/02/2026,FOO1736
+peperwortel,,,,,,,,,,,,05/02/2026,FOO1737
+pertrisen,"patrijzen, patrijs, patryzen",,,,,,,,,,,05/02/2026,FOO1106
+perzik,"persicken, persiken",peach,http://purl.obolibrary.org/obo/FOODON_03315502,,fruit,,,,,,,09/12/2025,FOO254
+peterceliesaus,pieterceliesaus,,,,,,,,,,,05/02/2026,FOO1738
+petersil,"peeterselie, peterselie, peterceli, petercelie, pietercelie",parsley,http://purl.obolibrary.org/obo/FOODON_03000230,,condiment,,,,,,,05/02/2026,FOO77
+pieterman,,,,,fish,,,,,,,07/07/2025,FOO366
+pik,,pitch,,,,used for isolating bottle contents from air,,,,,"bewaren,stopzeling met gesmolten pik",15/09/2025,FOO925
+pimpernel,,,,,,,,,,,,05/02/2026,FOO1739
+pistasje,"pistache, pistasjes",,,,,,,,,,,05/02/2026,FOO1740
+platvis,"platvissen, pladdysen","flatfish, flounder",http://purl.obolibrary.org/obo/FOODON_03308783,,fish,,,,,,,08/12/2025,FOO122
+poeijer-suiker,poeijer zuiker,sugar powder,,,bakery,,,suiker,,,,19/08/2025,FOO694
+pompoen,pompoenen,,,,,,,,,,,05/02/2026,FOO1742
+poot,pooten,,,,,,,,,,,05/02/2026,FOO1743
+Portugals sout,,,,,,,,zout,,,,10/12/2025,FOO1466
+postelein,"porcelein, pastelyn, pastelein",purslane,http://purl.obolibrary.org/obo/FOODON_03411642,portulaca,herb,,,,,,,27/11/2025,FOO72
+potagie,"potaigen, potayge, potaygyen",,,,,"stevige lepelkost, soort\
+dikke soep; ook: in vocht gekookt gerecht, dat met het kooknat op tafel komt;\
+niet alleen wat wij ‘soep’ noemen.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1064
+potasch,,potash,,,,,,,,,,10/11/2025,FOO1328
+potsuycere,"potsuycker, potsuyckere, potsuyckers",,,,,meel- of poedersuiker,Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1065
+pottagie,pottagien,,,,,,,,,,,05/02/2026,FOO1744
+pour de duc,"pour de duck, poudre de duc",,,,,"poeder van de\
+hertog, een kruidenmengsel van onbekende samenstelling.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1066
+prei,"praay, prey",leek,,,,,,,,,,05/02/2026,FOO1354
+prosint,,,,,,,,,,,,07/10/2025,FOO1125
+pruim,"pruimen, pruymen",plum,http://purl.obolibrary.org/obo/FOODON_00003483,,fruit,,,,,,,05/02/2026,FOO311
+pudding,podding,,,,,,,,,,,05/02/2026,FOO1741
+quaetbeleyt,,,,,,"hete wijndrank gebonden met eieren; in Eenen nyeuwen\
+coock boeck (ed. Cockx-Indestege, p. 219, nr. XIV 64) ‘quaet-beleyt oft\
+moedersoch’ geheten.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1067
+quendel,,,,,,wilde tijm,,,,,,05/02/2026,FOO1746
+raap,"rapen, raapen",turnip,,,vegetable,,,,,,,05/02/2026,FOO766
+raapsmout,raeptsmout,,,,,,,,,,,05/02/2026,FOO1747
+raeptsmout ghebernt,"gheberrent raeptsmout, raeptsmouts dat gebernt es",,,,,"alvorens te bakken werd de olie uitgebrand om de olie-achtige\
+smaak weg te nemen. Koolhydraathoudende produkten (bijvoorbeeld brood)\
+werden toegevoegd om, na chemische reactie door de hoge temperatuur, een\
+zoetige smaak eraan te geven (vergelijk De Verstandige Kok of Sorghvuldige\
+Huyshoudster, ed. 1711, p. 76).",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1068
+ranzig en rauw spek,,,,,meat,,,spek,,"rauw,ranzig",,09/07/2025,FOO464
+ratafia,,,,,,,,,,,,15/09/2025,FOO937
+rauwe kweeperen,raauwe quee-peeren,raw quinces,http://purl.obolibrary.org/obo/FOODON_03302976,,fruit,,,kweepeer,,rauw,,09/12/2025,FOO199
+rauwe snijbonen,raauwe snyboonen,raw string beans,http://purl.obolibrary.org/obo/FOODON_03000212,,vegetable,,,snijboon,,rauw,,09/12/2025,FOO201
+recotten,,,,,,,,,,,,05/02/2026,FOO1748
+reiger,"reyger, reygers",,,,,,,,,,,07/10/2025,FOO1113
+Reinetten,,,,,,,,appel,,,,15/09/2025,FOO930
+reuzel,reusel,,,,,,,,,,,05/02/2026,FOO1749
+ribben,"borst, rib, ribbetjes",spare ribes / rib eye,,,,,,,,,,05/02/2026,FOO1465
+rijs,rijst,,,,,,,,,,,07/10/2025,FOO1121
+rivierkrab,rivier-krabben,,,,,,,krab,,,,07/07/2025,FOO389
+rivierkreeft,rivier-kreeften,,,,,,,kreeft,,,,07/07/2025,FOO383
+rode kers,"rode kriecken, roode kriecken",red cherry,http://purl.obolibrary.org/obo/FOODON_00003478,,fruit,,,,,,,08/12/2025,FOO142
+roffioelen,,,,,,"meestal een soort pasteitje van twee plakken\
+gistdeeg met een vulling ertussen. Vergelijk ravioli: eveneens een gevulde\
+deegwaar, maar van een ander type deeg. Recept 127 verwijst naar het\
+voorgaande recept voor het deeg van rofffioelen. De vulling varieerde met het\
+seizoen: een vulling van vruchten en noten in de vastentijd of een vulling van\
+vlees of merg daarbuiten. De ‘roffioelen van wermoese’ (131) zijn afwijkend.\
+Daar gaat het om een kookdeeg. Het resultaat ervan is te vergelijken met ‘gnocchi\
+verdi’, maar dan zonder ei. Zie ook: wermoese.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1069
+rog,,ray,http://purl.obolibrary.org/obo/FOODON_03542463,,fish,,,,,,,08/12/2025,FOO191
+rogge,roggen,,,,,,,,,,,05/02/2026,FOO1750
+rollade,,,,,,,,,,,,05/02/2026,FOO1752
+rolpens,rolpensen,tripe,http://purl.obolibrary.org/obo/FOODON_03315155,,meat,,,,,,,05/02/2026,FOO232
+romp,,,,,,,,,,,,05/02/2026,FOO1754
+roode aalbezien,,red currant,,,,,,aalbes,,rood,,11/12/2025,FOO325
+roode wijn,rode wijn,red wine,,,alcoholic beverage,,,wijn,,,,19/08/2025,FOO698
+rookvleesch,,,,,,,,,,,,05/02/2026,FOO1755
+rookworst,rook-worst,smoked sausage,http://purl.obolibrary.org/obo/FOODON_00001221,,meat,,,,,,,08/12/2025,FOO164
+room,,,,,,,,,,,,23/10/2025,FOO1256
+roomsaus,,,,,,,,,,,,05/02/2026,FOO1756
+roose,"roosen, roozen, rose",,,,,,,,,,,05/02/2026,FOO1757
+roosemarijn,"rosemaryn, rasemarijn, rosmaryn, roosmarijn, rosmarijn",rosemary,http://purl.obolibrary.org/obo/FOODON_03411495,,condiment,,,,,,,06/02/2026,FOO84
+roosewater,"roose water, roose-water, rooswaters, rozewater, roosewaters, rooswater, roozewater",rose water,,,,"gemaakt door het distilleren van\
+rozeblaadjes.",Een notabel boecxken van cokeryen,water,,,,05/02/2026,FOO1199
+rootsuyckere,,,,,,"bruine suiker? Conform ‘root geherst broot’ = bruin\
+geroosterd brood. Zie ook: brootsuycker.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1071
+rosetten,rode poon,,,,fish,,,,,,,07/10/2025,FOO1149
+rossolis,,,,,,,,,,,,15/09/2025,FOO936
+rozen,,roses,http://purl.obolibrary.org/obo/FOODON_03411225,,flower,,,,,,,11/12/2025,FOO71
+rozenazijn,rozenazyn,rose vinegar,,,,,,"azijn,rozen",,,,11/12/2025,FOO500
+rozenbottel,"rozenbottels, roozenbottels, roozebottels",rosehip,https://www.wikidata.org/wiki/Q46740,,flower,,,,,,,09/12/2025,FOO310
+rozenknoppen,rose-knoppen,rosebuds,http://purl.obolibrary.org/obo/FOODON_03411225,,flower,,,rozen,,,,11/12/2025,FOO248
+rozijn,"rozijnen, rosijn, rosijnen, rosynen, rosynen, rozyn, rozynen",,,,,,,,,,,05/02/2026,FOO1758
+rug,"rugge, ruggebeen, rugghe",,,,,,,,,,,05/02/2026,FOO1759
+rundvlees,"rundvleesch, rintvleesch, ryntvleessche, rintvleessche, runtvleesch",beef,http://purl.obolibrary.org/obo/FOODON_02000403,,meat,,,,,,,05/02/2026,FOO124
+saenvladen,,,,,,"flan-achtig gerecht zonder bodem. Gerecht op basis van\
+room, met eidooier en bloem gebonden en op smaak gebracht met suiker.",Een notabel boecxken van cokeryen,vladen,,,,07/10/2025,FOO1072
+saffraan,"saffraen, saffaraen, safferaen, saffraens, sofferaens, soffraen, soffraens",,,,,,,,,,,05/02/2026,FOO1760
+salade,,salad,http://purl.obolibrary.org/obo/FOODON_03316042,,vegetable,,,,,,,11/12/2025,FOO285
+salie,"saly, savie",sage,,,,,,,,,,05/02/2026,FOO941
+salm hutspot,,,,,,,,"zalm,hutspot",,,,07/07/2025,FOO335
+salm-pastey,,,,,,,,"zalm,pastei",,,,07/07/2025,FOO338
+"salte gemenget van asschen-, Bay- of seelsalt",,,,,,,,zout,,,,12/12/2025,FOO1493
+sane,,,,,,"'ghefruytte sane’ of ‘cremefrijt’ (vgl. Eenen nyeuwen coock boeck,\
+ed. Cockx-Indestege, p. 218, nr. XIV 61), een gerecht op basis van room,\
+gebonden met broodkruim of oubliewafeltjes en eidooier, op smaak gebracht\
+met suiker. Het gerecht wordt gekookt en niet gebakken. Deze massa kon\
+vervolgens ook als vulling van een taart dienst doen (cf. Van Winter, 1994, p.\
+5).",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1073
+sap,,juice,,,fruit,,,,,,,18/08/2025,FOO628
+sardien,"sardinen, sardine, sardynen, sardijnen",sardine,http://purl.obolibrary.org/obo/FOODON_03411558,,fish,,,,,,,08/12/2025,FOO179
+saus,"sauce, sausse, sause, sausen, sausken, sauz",sauce,http://purl.obolibrary.org/obo/FOODON_03311146,,sauce,,,,,,,05/02/2026,FOO152
+sausbaars,,,,,fish,,,baars,,,,07/07/2025,FOO316
+sause Robert,,,,,,"vgl. Taillevent, p. 170. Hier is een overeenkomstig recept\
+‘Pastés de poules a la saulce Robert’ opgenomen. Over de oorsprong van de\
+naam van de saus is ons niets bekend.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1074
+sause van okernoten,,,,,,,,"saus,walnoten",,,,07/10/2025,FOO1159
+saveraet,,,,,sauce,"saus met gekruide smaak (cf. Jansen-Sieben, 1978, p. 526). In\
+‘saveraet’ is het Franse saveur = ‘geurige smaak’ te herkennen.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1075
+Savoij-kool,,Savoy cabbage,,,vegetable,,,kool,,,,21/08/2025,FOO767
+savooikool,sauoysche coolen,Savoy cabbage,http://purl.obolibrary.org/obo/FOODON_00003684,,vegetable,,,,,,,11/12/2025,FOO299
+schaap,"schaape, schaapen, schaeps, schapen",,,,,,,,,,,05/02/2026,FOO1762
+schaape-vet,,sheep fat,,,,,,,,,,15/09/2025,FOO939
+schaapenat,,,,,,,,schaap,,,,05/02/2026,FOO1763
+schaapevet,,,,,,,,schaap,,,,05/02/2026,FOO1764
+schaapevlees,,,,,,,,schaap,,,,05/02/2026,FOO1765
+schalbach,,,,,,,,haring,,,,12/12/2025,FOO1494
+schelp,"schulp, schulpen, schelpen",shellfish species,http://purl.obolibrary.org/obo/FOODON_03411433,,seafood,,,,,,,09/12/2025,FOO263
+schelvis,schelvisch,haddock,http://purl.obolibrary.org/obo/FOODON_03308024,,fish,,,,,,,09/12/2025,FOO262
+schenkel,schinkel,,,,,,,,,,,06/02/2026,FOO1766
+schijf,"schyf, schyfjens, schyfjes, schyven",,,,,,,,,,,06/02/2026,FOO1820
+schil,"schillen, schellen, scellen",,,,,,,,,,,06/02/2026,FOO1819
+schildpad,"schildpadden, schild-padden",,,,,,,,,,,07/07/2025,FOO319
+schol,,plaice,http://purl.obolibrary.org/obo/FOODON_03412570,,fish,,,,,,,08/12/2025,FOO180
+schoon water,,clean water,,,,,,water,,,,21/08/2025,FOO769
+schotse schelpen,schotse schulpen,Scottish shells,http://purl.obolibrary.org/obo/FOODON_03411433,,seafood,,,schelp,,schots,,11/12/2025,FOO264
+schouder,schouwder,,,,,,,,,,,06/02/2026,FOO1817
+schub,"schubben, schobben",,,,,,,,,,,06/02/2026,FOO1818
+seelsalt,,,,,,,,zout,,,,12/12/2025,FOO1490
+selderie,,,,,,,,,,,,05/02/2026,FOO1767
+Seudres zout,"Seudris sout, Sutders sout, Seuters zout",,,,,,,zout,,,,07/01/2026,FOO1456
+sijroop,,syrup,,,,,,,,,,08/07/2025,FOO433
+siroop,"syroop, syrope, sirope",sirop,http://purl.obolibrary.org/obo/FOODON_03303225,,"preservative,fruit,sauce",,,,,,,06/02/2026,FOO156
+sleden,,,,,,,,,,,,07/07/2025,FOO306
+slijm,slym,,,,,,,,,,,06/02/2026,FOO1821
+sluperkens,,,,,,"sluperkens oft roffioelen van mergh’: pasteitjes met een\
+vulling van merg, suiker, krenten en eidooiers. Zie ook roffioelen.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1076
+smeeraal,smeer-aal,,,,fish,,,paling,,,,07/07/2025,FOO369
+snijboon,"snybonen, snyboonen",string bean,http://purl.obolibrary.org/obo/FOODON_03540599,,vegetable,,,,,,,08/12/2025,FOO193
+snip,"snippen, snipkens",,,,,,,,,,,05/02/2026,FOO1768
+snoek,"snoecken, snoeck, snoec, snock",pike,http://purl.obolibrary.org/obo/FOODON_03411293,,fish,,,,,,,27/11/2025,FOO101
+soep,"soepe, soup, soupe",soup,http://purl.obolibrary.org/obo/FOODON_03400865,,,,,,,,koken,05/02/2026,FOO204
+sofferaen,,,,,,,,,,,,07/10/2025,FOO1098
+soja,,soy,http://purl.obolibrary.org/obo/NCIT_C72010,,condiment,,,,,,,09/12/2025,FOO255
+"soja, zo goed als die uit Oost-Indien komt",,soya as good as it comes from the East Indies,https://w3id.org/gold.vocab/Soy-sauce,,condiment,,,soja,,zo goed als die uit Oost-Indien komt,,09/12/2025,FOO256
+sop,"soppen, sope, sopkens, tsop",,,,,"half vloeibare spijs, veelal met geweekt brood. Ook\
+gebruikt in de betekenis van kooknat. In recept 86 zou het kunnen betekenen:\
+geweekt brood.",Een notabel boecxken van cokeryen,,,,,05/02/2026,FOO1077
+Spaans sout,spaens zout,,,,,,,zout,,,,10/12/2025,FOO1455
+specerij,"specerie, specerije, specerijen, speceryen, specien",,,,,,,,,,,06/02/2026,FOO1771
+speenvarken,,"suckler pig, piglet",http://purl.obolibrary.org/obo/FOODON_00003372,,meat,,,,,,,08/12/2025,FOO158
+spek,"speck, specke, speckx",bacon,http://purl.obolibrary.org/obo/FOODON_03317331,,meat,,,,,,,05/02/2026,FOO167
+spekworst,,bacon sausage,http://purl.obolibrary.org/obo/FOODON_03317331 http://purl.obolibrary.org/obo/FOODON_03400798,,meat,,,worst,,,,11/12/2025,FOO273
+spicanardi,,,,,,"wortelstok van Acorus calamus L., ook kalmoes of calmus\
+geheten. Zie ook: calani aromatici.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1078
+spier,,,,,,,,,,,,06/02/2026,FOO1822
+spiering,"spierinck, spierlinck, spierinc",smelt,http://purl.obolibrary.org/obo/FOODON_03411904,,fish,,,,,,,08/12/2025,FOO121
+spijs,spise,,,,,,,,,,,07/10/2025,FOO1111
+spinazie,"spenasie, spinaad, spinagie",,,,,,,,,,,05/02/2026,FOO1772
+spruit,"spruiten, spruyten",,,,,,,,,,,05/02/2026,FOO1773
+St. Maartens sout,St. Martens zout,,,,,,,zout,,,,19/12/2025,FOO1461
+St. Ubes zout,Setubals zout,,,,,,,,,,,19/12/2025,FOO1553
+steelmoes,stengelmoes,,,,vegetable,,,,,,,04/07/2025,FOO280
+stekelbesien,,,,,,,,bes,,,,05/02/2026,FOO1774
+sterke wijnazijn,sterke wynazyn,,,,,,,wijnazijn,,sterk,,09/07/2025,FOO509
+steur,,sturgeon,http://purl.obolibrary.org/obo/FOODON_03411465,,fish,,,,,,,08/12/2025,FOO153
+stokvis,"stokvisch, gedroogde vis",stockfish,http://purl.obolibrary.org/obo/FOODON_03317041,,fish,,,,,droog,,09/12/2025,FOO205
+stokvis die extra blank en wit is,,stockfish that is extra clear and white,http://purl.obolibrary.org/obo/FOODON_03317041,,fish,,,stokvis,,extra blank en wit,,11/12/2025,FOO266
+Straets sout,,,,,,,,zout,,,,10/12/2025,FOO1463
+stremsel,,,,,,,,,,,,05/02/2026,FOO1775
+struif,struyf,,,,,,,,,,,05/02/2026,FOO1776
+struyven,,,,,,,,,,,,07/10/2025,FOO1157
+struyven binnen der vastenen,,,,,,"op de strenge vastendagen was\
+rooms-katholieken niet toegestaan eieren te eten. In plaats van met eieren wordt\
+hier een beslag gemaakt van fijngemaakte kuit van snoek, aangelengd met water\
+en gebonden met bloem.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1079
+stuer van Uccle,,,,,,"gerecht van harde eieren met een saus van boter en\
+mosterd (vgl. Kampersteur). Imitatie van kuit, de eieren van steur. Ukkel (in\
+het Frans: Uccle) is een van de negentien randgemeenten van Brussel. In Eenen\
+nyeuwen coock boeck (ed. Cockx-Indestege, p. 218, nr. XIV 61) heet een\
+soortgelijk gerecht ‘Kempense stuer’.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1080
+subbelet,subelette,,,,sauce,"zomersaus met weinig of geen ‘hete’ kruiden;\
+werkt dus eerder verkoelend. In de winter gaf men volgens recept 158 een\
+pepersaus. Zie daarvoor: peper.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1081
+succaden,sukade,,,,,,,,,,,05/02/2026,FOO1777
+suiker,"fuiker, suijker, suycker, suyckere, suyckers, suyker, suykerey, zuiker",sugar,http://purl.obolibrary.org/obo/FOODON_03420108,,preservative,,,,,,,05/02/2026,FOO68
+suikerbeschuit,suiker-beschuit,sugar rusk,http://purl.obolibrary.org/obo/FOODON_03540162,,bakery,,,,,,,08/12/2025,FOO169
+suikerboontjes,suiker-boontjes,,,,vegetable,,,,,,,09/12/2025,FOO309
+sulte,verckenssulte,,,,,vet keelstuk van varken; hier in een kimmeneye verwerkt.,Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1082
+suver [haring],,,,,,,,haring,,,,12/12/2025,FOO1498
+suyckercoecken,,,,,,"zie het recept van suikerkaakjes in De Volmaakte\
+Hollandsche Keukenmeid, ed. 1761, pag. 44. Hierin wordt een verhouding\
+gegeven van de ingrediënten: vier delen bloem, drie delen boter, twee delen\
+suiker en een beetje ei.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1083
+suypen,kandeel,,,,,"In dit recept is het een lepelkost, bereid uit\
+bier of wijn en gebonden met eidooiers en bloem.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1084
+swesers,"zweserikken, zwezerikken, zweezerikken",,,,,,,,,,,05/02/2026,FOO1778
+taart,"taerte, taarte, taarten, taerten, toert, toerte, toerten",,,,,,,,,,,05/02/2026,FOO329
+tarbot,,turbot,http://purl.obolibrary.org/obo/FOODON_03307992,,fish,,,,,,,08/12/2025,FOO181
+tarwe,tarwen,,,,,,,,,,,05/02/2026,FOO1779
+tarwen meel,"tarwenmeel, tarwemeel",,,,,,,meel,,,,05/02/2026,FOO1198
+thee,,,,,,,,,,,,05/02/2026,FOO1780
+tijm,"thym, thijm, tym, tymus",,,,,,,,,,,05/02/2026,FOO1781
+tong,"tongen, tonge",,,,fish,,,,,,,05/02/2026,FOO318
+tong,"tongen, tonge",,,,meat,,,,,,,05/02/2026,FOO1782
+tonharinck,,,,,,,,haring,,,,12/12/2025,FOO1488
+tonijn,,,,,fish,,,,,,,07/07/2025,FOO378
+tornisol,tornysol,,,,,"lakmoes, purperrode kleurstof, gebruikt\
+in yppocras en clareyt.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1085
+tresie,,,,,,"dragee, versuikerd anijszaad, vergelijkbaar met onze witte of roze\
+muisjes; dergelijke dragees werden ook wel aan het eind van de maaltijd\
+geserveerd, in combinatie met hippocras, oubliën, soms wat rozijnen, noten en\
+wat fruit (Ketcham Wheaton, 1988, p. 23).",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1086
+truffel,truffels,,,,,,,,,,,06/02/2026,FOO1823
+tuinboon,"thuin-boonen, tuinbonen, tuin-boonen",broad bean,http://purl.obolibrary.org/obo/FOODON_03301227,,vegetable,,,,,,,09/12/2025,FOO202
+turkse boon,turcksche boonen,(green) beans,http://purl.obolibrary.org/obo/FOODON_03540600,,vegetable,,,,,,,08/12/2025,FOO140
+varken,"varkens, vercken, verckens, verkens",pig,,,,,,,,,,05/02/2026,FOO793
+varkensdarmen,,,,,,,,,,,,05/02/2026,FOO1783
+varkenspekelworst,varkens pekel worst,pickled pork sausage,http://purl.obolibrary.org/obo/FOODON_00002729,,meat,,,worst,,,,09/12/2025,FOO233
+varkenspens,verckenspeynskens,pork belly,http://purl.obolibrary.org/obo/FOODON_02000281,,meat,,,,,,,08/12/2025,FOO129
+varkensvlees,"verckensvlees, verckenvleesce, varkensvleesch, verckensvlees",pork,http://purl.obolibrary.org/obo/FOODON_00001038,,meat,,,,,,,05/02/2026,FOO107
+varkensworst,varkens-worst,pork sausage,http://purl.obolibrary.org/obo/FOODON_00002729,,meat,,,worst,,,,11/12/2025,FOO277
+varkensworst zonder zout,varken worst,unsalted pork sausage,http://purl.obolibrary.org/obo/FOODON_00002729,,meat,,,"varkensvlees,worst",,ongezouten,,08/12/2025,FOO168
+vastenvladen,,,,,,"flan-achtig vastengerecht zonder deegbodem, waarin melk\
+en eieren vervangen zijn door amandel‘melk’ en rijst. Zie ook: vladen en\
+vlayentop.",Een notabel boecxken van cokeryen,vladen,,,,07/10/2025,FOO1087
+veldhoen,veldhoenderen,,,,,,,hoender,,,,05/02/2026,FOO1784
+venezoen,,,,,,,,,,,,07/07/2025,FOO345
+venisoene,"venisoen, wiltbrade, wildbraad, wiltbraet, wyltbraet",,,,,,,,,,,07/10/2025,FOO1104
+venkel,venckel,,,,,,,,,,,05/02/2026,FOO992
+venkelzaad,venkelzaat,,,,,,,,,,,05/02/2026,FOO1785
+verjuis,"verjuys, verjuyse, verjus, verius, veriuys",,,,,"zuur vruchtesap, meestal van onrijpe druiven of\
+groene appelen, dat als een soort azijn bij de bereiding van sausen gebruikt\
+wordt.",Een notabel boecxken van cokeryen,,,,,06/02/2026,FOO1088
+verse haring,versse haring,,,,fish,,,haring,,vers,,07/07/2025,FOO374
+vet,"smout, vets",grease,http://purl.obolibrary.org/obo/FOODON_00003265,,,,,,,,,06/02/2026,FOO272
+vijg,vijgen,,,,,,,,,,,05/02/2026,FOO1786
+vin,vinnen,,,,,,,,,,,06/02/2026,FOO1824
+vink,vinken,,,,,,,,,,,05/02/2026,FOO1787
+violierbloemen,violier-bloemen,violet flowers,http://purl.obolibrary.org/obo/NCBITaxon_13757,,flower,,,,,,,09/12/2025,FOO241
+vis,"vissce, vysch, visch, visscen, vissche, visschen",fish,http://purl.obolibrary.org/obo/FOODON_03315446,,fish,,,,,,,05/02/2026,FOO100
+vis-worsten,,,,,fish,,,"vis,worst",,,,07/07/2025,FOO367
+vischlijm,,,,,fish,,,vis,,,,28/10/2025,FOO1289
+vislijm,"vislym, vischlym",,,,,,,,,,,05/02/2026,FOO1788
+vissop,,,,,,,,"vis,sop",,,,05/02/2026,FOO1789
+vla,vlade,,,,,,,,,,,05/02/2026,FOO1790
+vladen,,,,,,"flan-achtig gebak zonder deegbodem, waarin melk gebonden\
+wordt door eidooier en bloem. Zie ook: vlayentop.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1089
+vleesch,"vleesche, vlees, tvleesch, vleessche",meat,http://purl.obolibrary.org/obo/FOODON_03400793,carnis,meat,,,,,,,05/02/2026,FOO73
+vleeschcruyt,,,,,,,,,,,,05/02/2026,FOO1791
+vleesnat,"vleeschnat, vleeschsop, vleeschsope, vleesnat, vleessap, vleessop, vleessope",,,,,,,,,,,05/02/2026,FOO1792
+vleestaarten,vleeschtaerten,,,,,,,"vleesch,taart",,,,07/10/2025,FOO1152
+vleugel,"vleugelen, vleugels",,,,,,,,,,,05/02/2026,FOO1793
+vlierbes,"vlier, vlierbezzen, vlierbessen",elderberry,http://purl.obolibrary.org/obo/FOODON_00003678,,fruit,,,,,,,27/11/2025,FOO67
+vlies,vliezen,,,,,,,,,,,06/02/2026,FOO1825
+vlote,vloten,,,,,grote rog,Een notabel boecxken van cokeryen,,,,,02/07/2025,FOO120
+voet,voeten,,,,,,,,,,,05/02/2026,FOO1794
+vogel,vogels,,,,,,,,,,,05/02/2026,FOO1795
+vogelnesjes,,,,,,,,,,,,05/02/2026,FOO1796
+volle haring,vollen,,,,fish,,,haring,,,,12/12/2025,FOO899
+voor-haaringh,,,,,,,,haring,,,,10/12/2025,FOO1453
+voorn,voren,roach,http://purl.obolibrary.org/obo/FOODON_03542234,,fish,,,,,,,08/12/2025,FOO192
+vors,"kikvorssen, vorssen, fors, kikker",,,,,,,,,,,05/02/2026,FOO385
+vrucht,"fruyten, vruchten, vrugten",fruit,http://purl.obolibrary.org/obo/FOODON_03304644,,fruit,,,,,,,05/02/2026,FOO141
+vulsel,"volsel, vulsele",,,,,,,,,,,07/10/2025,FOO331
+vuyl zout,,,,,,,,zout,,vuil,,12/12/2025,FOO1503
+wafel,wafelen,,,,,,,,,,,05/02/2026,FOO1798
+walnoten,okernoten,,,,,,,,,,,07/10/2025,FOO1158
+warm water,,warm water,,,,,,water,,,,23/10/2025,FOO1255
+water,,,,,,,,,,,,07/07/2025,FOO397
+watervisch,,,,,fish,,,,,,,07/07/2025,FOO315
+waveraet,waveraten,,,,,"het zelfstandig naamwoord\
+‘waveraet’ kan betekenen gezouten viswater, pekel, maar kan soms een benaming\
+zijn voor iets wat zou kunnen lijken op het garum uit de Romeinse tijd.\
+Waveraten kan dan betekenen: ‘in ruim vissop koken’, maar ook: ‘in garum\
+laten manneren’ (cf. Jansen-Sieben, 1978, p. 524 en 525). Waveraet kan ook\
+betekenen: water met zout en azijn (cf. Braekman, 1986, p. 147). In recept 15\
+vinden we een bevestiging daarvan: snoek kookt men gewoonlijk in wijn of in\
+half wijn/half water met wat azijn, kortom in een zuur milieu. De oorsprong\
+van het woord is onbekend. Zie ook: natuere.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1091
+wei,,whey,,serum,,,,,,,,17/07/2025,FOO562
+wermoes,wermoese,,,,,"bladgroente, waarmee een gerecht een groene\
+kleur krijgt. Spinazie, een bekende groente in die tijd, wordt in ons kookboek\
+niet expliciet genoemd, maar is in recept 131 een uitstekend kleurmiddel. Door\
+gebruik van wermoes wordt in recept 131 een groene deegwaar, een soort\
+‘gnocchi verdi’, verkregen. Zie daarvoor ook: roffioelen van wermoese.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1092
+westindisch sout,,,,,,,,zout,,,,10/12/2025,FOO1462
+wijn,"wyn, wijne",wine,,vinum,,,,,,,,07/10/2025,FOO434
+wijnazijn,wynazyn,wine vinegar,http://purl.obolibrary.org/obo/FOODON_03301228,acetum vini,preservative,,,azijn,,,,27/11/2025,FOO69
+wijngaards-ranken,,vine branches,,vitis vinifera,,,,,,,,14/10/2025,FOO1200
+wijnsteen,wijn-steen,winestone,,,,,,wijn,,,,15/09/2025,FOO934
+wijnsuypen,,,,,,"in dit recept is het een lepelkost bereid uit wijn, verjus en\
+bouillon, gebonden met eidooier en bloem en met vlees gevuld. Zie ook: candeel.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1093
+wilde entvoghelen,,,,,,,,eend,,wild,,07/10/2025,FOO1134
+wilde gheyten,,,,,,,,geit,,wild,,07/10/2025,FOO1109
+wit bruwet,,,,,sauce,"gebonden saus. De ‘wit bruwet’ wordt ook\
+wel ‘witmoes’ genoemd, een variant van blancmanger, een amandelsaus; er\
+bestaan ook gele, groene en bruine brouwetten, die gekleurd zijn met\
+respectievelijk saffraan (3), groene kruiden en bruine suiker en/of specerijen.",Een notabel boecxken van cokeryen,bruwet,blancmengier,,,07/10/2025,FOO1028
+wit poeder,,white powder,,,,,,,,,,26/11/2025,FOO1422
+witte bonen,witte boonen,,,,vegetable,,,,,,,09/12/2025,FOO314
+witte boom olie,,tea tree oil,http://purl.obolibrary.org/obo/FOODON_03414776,,condiment,,,,,,,11/12/2025,FOO80
+witte brood,"wittebrood, wittebrooden, wittebroot, wittenbroot",white bread,,,grain,,,brood,,,,05/02/2026,FOO1323
+witte kool,,,,,vegetable,,,kool,,,,21/08/2025,FOO770
+witte wijn,,white wine,,,alcoholic beverage,,,wijn,,,,19/08/2025,FOO699
+witte worst,,white sausage,http://purl.obolibrary.org/obo/FOODON_03542183,,meat,,,worst,,wit,,11/12/2025,FOO275
+witte zuiker,witte suiker,white sugar,,,,,,suiker,,,,16/09/2025,FOO958
+worst,"worsten, saucysen, saucierkens, saucisen, saucyzen, sausysen",sausage,http://purl.obolibrary.org/obo/FOODON_03400798,,meat,,,,,,,05/02/2026,FOO146
+wortel,"wortelen, worteltjes",carrot,,,vegetable,,,,,,,05/02/2026,FOO765
+wrongel,,,,,,,,,,,,05/02/2026,FOO1799
+wulken,willocxen,"whelks, sea snails",http://purl.obolibrary.org/obo/FOODON_03542528,,fish,,,,,,,08/12/2025,FOO117
+zalm,"salme, salm",salmon,http://purl.obolibrary.org/obo/FOODON_00003473,,fish,,,,,,,08/12/2025,FOO133
+zee-aal,geep,,,,,,,paling,,,,07/07/2025,FOO371
+zee-kreeft,zee-kreeften,,,,,,,kreeft,,,,07/07/2025,FOO379
+zeeajuin,zééajuin,,,,,,,,,,,09/07/2025,FOO502
+zeehaan,"zeehaen, zee-haen",,,,,,,,,,,07/07/2025,FOO332
+zeekat,zee-kat,,,,,,,,,,,07/07/2025,FOO365
+zeelt,"luwe, louw",tench,http://purl.obolibrary.org/obo/FOODON_03542235,Cyprinus tinca,fish,karperachtige slijmige vis die leeft op de bodem van onze stilstaande of weinig stromende wateren,Een notabel boecxken van cokeryen,,,,,08/12/2025,FOO111
+zeem,Vleemsschen zeem,,,,,"ongepijnde honing,\
+dat is de (zoete, vette) honing die met is uitgeperst.",Een notabel boecxken van cokeryen,,,,,07/10/2025,FOO1094
+zeeotter,zee-otter,,,,,,,,,,,07/07/2025,FOO384
+zied-haring,,,,,fish,,,haring,,,,07/07/2025,FOO376
+zoet-hout,,,,,,,,,,,,10/11/2025,FOO1330
+zoete azijn,zoute azyn,,,,,,,azijn,,zoet,,09/07/2025,FOO504
+zoete-melk,"zoetemelk, soetemelc, soetemelck, soetemelk",,,,,,,melk,,,,05/02/2026,FOO1193
+zout,"sout, soute, souts",salt,http://purl.obolibrary.org/obo/CHEBI_24866,sal,preservative,,,,,,,05/02/2026,FOO3
+zout van graauwen zelle gesoden,"zout wat gezoden is, van goede harden graauwen zelle; selzout",,,,,,,zout,,,,07/01/2026,FOO1486
+zout van zout gesoden,"sout van zoute; soudt van soudt; zout, van zoute; cleynen soute van sout gesoden; wit ofte cleyn sout; kleynen Zoute van Zout ghezoden",,,,,,,zout,,,,07/01/2026,FOO1495
+zout water,,"saltwater, brine",,,,,,water,,,"inleggen,fermenteren",18/09/2025,FOO991
+zuiver water,,clean water,,,,,,water,,,,15/09/2025,FOO929
+zult,,"brine? Middle Dutch sulte (“brine, salted food”), cf. also German Suelze meaning galantijn",http://purl.obolibrary.org/obo/FOODON_03302715,,sauce,,,,,,zulten,11/12/2025,FOO162
+zult van vis,,,,,,,,"vis,zult",,,,07/07/2025,FOO380
+zuur,,pickle,http://purl.obolibrary.org/obo/FOODON_00003005,,vegetable,,,,,,,11/12/2025,FOO160
+zuuring,,,,,,,,,,,,05/02/2026,FOO1800
+zuurkool,,sauerkraut,http://purl.obolibrary.org/obo/FOODON_03301397,,vegetable,,,,,,,11/12/2025,FOO286
+zwaan,zwanen,,,,,,,,,,,09/07/2025,FOO467
+zwarte kers,swerte kriecken,black cherry,http://purl.obolibrary.org/obo/FOODON_00003478,,fruit,,,,,,,08/12/2025,FOO143
+zwoord,zwoort,,,,,,,,,,,05/02/2026,FOO1801

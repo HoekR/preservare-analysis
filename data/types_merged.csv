@@ -1,0 +1,743 @@
+Pref_label,final_type,w2v_type,sbert_type,w2v_conf,sbert_conf,mean_conf
+aalbes,fruit,fruit,fruit,1.0,1.0,1.0
+aalbessengelei,fruit,fruit,fruit,1.0,1.0,1.0
+aardappel,tuber,tuber,tuber,1.0,1.0,1.0
+abrikoos,fruit,fruit,fruit,1.0,1.0,1.0
+afval,meat,meat,meat,1.0,1.0,1.0
+amandel,nut,nut,nut,1.0,1.0,1.0
+amandelmelk,nut,nut,nut,1.0,1.0,1.0
+andijvie,vegetable,vegetable,vegetable,1.0,1.0,1.0
+ansjovis,fish,fish,fish,1.0,1.0,1.0
+appel,fruit,fruit,fruit,1.0,1.0,1.0
+artisjok,vegetable,vegetable,vegetable,1.0,1.0,1.0
+artisjokken stoelen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+asperge,vegetable,vegetable,vegetable,1.0,1.0,1.0
+aspergeboon,vegetable,vegetable,vegetable,1.0,1.0,1.0
+azijn,preservative,preservative,preservative,1.0,1.0,1.0
+baars,fish,fish,fish,1.0,1.0,1.0
+bastaert,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+berbeel,fish,fish,fish,1.0,1.0,1.0
+berberis,fruit,fruit,fruit,1.0,1.0,1.0
+berm,fish,fish,fish,1.0,1.0,1.0
+beschuit,bakery,bakery,bakery,1.0,1.0,1.0
+bete-wortelen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+bier,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+bipeper,sauce,sauce,sauce,1.0,1.0,1.0
+blikvis,fish,fish,fish,1.0,1.0,1.0
+bloedpekel,preservative,preservative,preservative,1.0,1.0,1.0
+bloem,grain,grain,grain,1.0,1.0,1.0
+boerenbonen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+bokking,fish,fish,fish,1.0,1.0,1.0
+boon,vegetable,vegetable,vegetable,1.0,1.0,1.0
+bot,fish,fish,fish,1.0,1.0,1.0
+boter,dairy,dairy,dairy,1.0,1.0,1.0
+braadharing,fish,fish,fish,1.0,1.0,1.0
+brabantse worst,"meat,bakery","meat,bakery","meat,bakery",1.0,1.0,1.0
+brandewijn,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+brasem,fish,fish,fish,1.0,1.0,1.0
+brood,bakery,bakery,bakery,1.0,1.0,1.0
+bruinvis,fish,fish,fish,1.0,1.0,1.0
+champignons,mushroom,mushroom,mushroom,1.0,1.0,1.0
+cider,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+citroen,fruit,fruit,fruit,1.0,1.0,1.0
+clareyt,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+compote,fruit,fruit,fruit,1.0,1.0,1.0
+conserf van citroenen in koekjes,"fruit,bakery","fruit,bakery","fruit,bakery",1.0,1.0,1.0
+conserf van oranjebloesem in koekjes,flower,flower,flower,1.0,1.0,1.0
+conserf van violier-bloemen in koekjes,flower,flower,flower,1.0,1.0,1.0
+conserve van roosen,flower,flower,flower,1.0,1.0,1.0
+drooge confituren,fruit,fruit,fruit,1.0,1.0,1.0
+drooge vruchten,fruit,fruit,fruit,1.0,1.0,1.0
+drossieren,sauce,sauce,sauce,1.0,1.0,1.0
+druiventrossen,fruit,fruit,fruit,1.0,1.0,1.0
+eend,poultry,poultry,poultry,1.0,1.0,1.0
+ei,poultry,poultry,poultry,1.0,1.0,1.0
+elft,fish,fish,fish,1.0,1.0,1.0
+erwt,vegetable,vegetable,vegetable,1.0,1.0,1.0
+fazant,poultry,poultry,poultry,1.0,1.0,1.0
+foelie,condiment,condiment,condiment,1.0,1.0,1.0
+forel,fish,fish,fish,1.0,1.0,1.0
+gaffereyden,fish,fish,fish,1.0,1.0,1.0
+galentijn,sauce,sauce,sauce,1.0,1.0,1.0
+gans,poultry,poultry,poultry,1.0,1.0,1.0
+ganselsie,sauce,sauce,sauce,1.0,1.0,1.0
+garfereyden,sauce,sauce,sauce,1.0,1.0,1.0
+garnaal,seafood,seafood,seafood,1.0,1.0,1.0
+gedroogd vlees,meat,meat,meat,1.0,1.0,1.0
+gedroogde boonen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+gedroogde vis,fish,fish,fish,1.0,1.0,1.0
+geeps,fish,fish,fish,1.0,1.0,1.0
+gefarceerde komkommers,vegetable,vegetable,vegetable,1.0,1.0,1.0
+gekapte snoek,fish,fish,fish,1.0,1.0,1.0
+gekonfijte citroenen,fruit,fruit,fruit,1.0,1.0,1.0
+gekookte snijbonen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+gelardeerde melk,dairy,dairy,dairy,1.0,1.0,1.0
+gelei,sauce,sauce,sauce,1.0,1.0,1.0
+gelei [fruit],"fruit,preservative","fruit,preservative","fruit,preservative",1.0,1.0,1.0
+gengber,herb,herb,herb,1.0,1.0,1.0
+gepekeld varkensvlees,meat,meat,meat,1.0,1.0,1.0
+gerookte vis,fish,fish,fish,1.0,1.0,1.0
+gersten brood,grain,grain,grain,1.0,1.0,1.0
+gesuikerde amandelen,nut,nut,nut,1.0,1.0,1.0
+gevogelte,poultry,poultry,poultry,1.0,1.0,1.0
+gezouten campernoele,mushroom,mushroom,mushroom,1.0,1.0,1.0
+gezouten haring,fish,fish,fish,1.0,1.0,1.0
+gezouten paling,fish,fish,fish,1.0,1.0,1.0
+gezouten rundvlees,meat,meat,meat,1.0,1.0,1.0
+gezouten vis,fish,fish,fish,1.0,1.0,1.0
+"gezouten vlees, dat al te lang in het zout gelegen heeft",meat,meat,meat,1.0,1.0,1.0
+gharneye,sauce,sauce,sauce,1.0,1.0,1.0
+goud vis,fish,fish,fish,1.0,1.0,1.0
+griet,fish,fish,fish,1.0,1.0,1.0
+groene noten,nut,nut,nut,1.0,1.0,1.0
+groenerwten,vegetable,vegetable,vegetable,1.0,1.0,1.0
+grondel,fish,fish,fish,1.0,1.0,1.0
+grote baars,fish,fish,fish,1.0,1.0,1.0
+ham,meat,meat,meat,1.0,1.0,1.0
+ham van vis,fish,fish,fish,1.0,1.0,1.0
+hamele,meat,meat,meat,1.0,1.0,1.0
+haring,fish,fish,fish,1.0,1.0,1.0
+heilbot,fish,fish,fish,1.0,1.0,1.0
+herenboontjes,vegetable,vegetable,vegetable,1.0,1.0,1.0
+heylich water,sauce,sauce,sauce,1.0,1.0,1.0
+hippocras,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+hoofdvlees,meat,meat,meat,1.0,1.0,1.0
+hop,grain,grain,grain,1.0,1.0,1.0
+iele haring,fish,fish,fish,1.0,1.0,1.0
+ingelegen aspergiebonen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+ingelegen hop,grain,grain,grain,1.0,1.0,1.0
+ingelegen kroppen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+Jacobharing,fish,fish,fish,1.0,1.0,1.0
+kabeljauw,fish,fish,fish,1.0,1.0,1.0
+kalfsvlees,meat,meat,meat,1.0,1.0,1.0
+kalkoen,meat,meat,meat,1.0,1.0,1.0
+kandeel,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+kaneel,condiment,condiment,condiment,1.0,1.0,1.0
+kapoen,poultry,poultry,poultry,1.0,1.0,1.0
+karper,fish,fish,fish,1.0,1.0,1.0
+kaviaar,fish,fish,fish,1.0,1.0,1.0
+kimmeneyde,sauce,sauce,sauce,1.0,1.0,1.0
+kleine komkommertjes,vegetable,vegetable,vegetable,1.0,1.0,1.0
+knorhaan,fish,fish,fish,1.0,1.0,1.0
+koe-vleesch,meat,meat,meat,1.0,1.0,1.0
+koek,bakery,bakery,bakery,1.0,1.0,1.0
+komkommer,vegetable,vegetable,vegetable,1.0,1.0,1.0
+krab,seafood,seafood,seafood,1.0,1.0,1.0
+kreeft,fish,fish,fish,1.0,1.0,1.0
+krop,vegetable,vegetable,vegetable,1.0,1.0,1.0
+kruidnagel,condiment,condiment,condiment,1.0,1.0,1.0
+kruisbes,fruit,fruit,fruit,1.0,1.0,1.0
+kuit,fish,fish,fish,1.0,1.0,1.0
+kweemoes,fruit,fruit,fruit,1.0,1.0,1.0
+kweepeer,fruit,fruit,fruit,1.0,1.0,1.0
+labberdaan,fish,fish,fish,1.0,1.0,1.0
+lamprei,fish,fish,fish,1.0,1.0,1.0
+laurier,condiment,condiment,condiment,1.0,1.0,1.0
+limonade,fruit,fruit,fruit,1.0,1.0,1.0
+liqueur,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+maatjesharing,fish,fish,fish,1.0,1.0,1.0
+makreel,fish,fish,fish,1.0,1.0,1.0
+mandrice,sauce,sauce,sauce,1.0,1.0,1.0
+marmelade,fruit,fruit,fruit,1.0,1.0,1.0
+mede,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+meerzwijn,fish,fish,fish,1.0,1.0,1.0
+melk,dairy,dairy,dairy,1.0,1.0,1.0
+meulenaar,fish,fish,fish,1.0,1.0,1.0
+mispel,fruit,fruit,fruit,1.0,1.0,1.0
+mocloock,sauce,sauce,sauce,1.0,1.0,1.0
+morel,fruit,fruit,fruit,1.0,1.0,1.0
+mosselen,seafood,seafood,seafood,1.0,1.0,1.0
+mostert,condiment,condiment,condiment,1.0,1.0,1.0
+moutwijn,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+noot,nut,nut,nut,1.0,1.0,1.0
+nootmuskaat,condiment,condiment,condiment,1.0,1.0,1.0
+oester,seafood,seafood,seafood,1.0,1.0,1.0
+ongezouten vis,fish,fish,fish,1.0,1.0,1.0
+oranje,fruit,fruit,fruit,1.0,1.0,1.0
+oranje snippels,fruit,fruit,fruit,1.0,1.0,1.0
+oranjebloesem,flower,flower,flower,1.0,1.0,1.0
+osse-pekel,sauce,sauce,sauce,1.0,1.0,1.0
+ossenvlees,meat,meat,meat,1.0,1.0,1.0
+ossenworst,meat,meat,meat,1.0,1.0,1.0
+oud bier,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+paardenmelk,dairy,dairy,dairy,1.0,1.0,1.0
+paling,fish,fish,fish,1.0,1.0,1.0
+pan-aal,fish,fish,fish,1.0,1.0,1.0
+peer,fruit,fruit,fruit,1.0,1.0,1.0
+pekel,preservative,preservative,preservative,1.0,1.0,1.0
+pekel [mosterdsaus],preservative,preservative,preservative,1.0,1.0,1.0
+pekel-komkommers,vegetable,vegetable,vegetable,1.0,1.0,1.0
+pekelharing,fish,fish,fish,1.0,1.0,1.0
+peper,condiment,condiment,condiment,1.0,1.0,1.0
+perzik,fruit,fruit,fruit,1.0,1.0,1.0
+petersil,condiment,condiment,condiment,1.0,1.0,1.0
+pieterman,fish,fish,fish,1.0,1.0,1.0
+platvis,fish,fish,fish,1.0,1.0,1.0
+poeijer-suiker,bakery,bakery,bakery,1.0,1.0,1.0
+postelein,herb,herb,herb,1.0,1.0,1.0
+pruim,fruit,fruit,fruit,1.0,1.0,1.0
+raap,vegetable,vegetable,vegetable,1.0,1.0,1.0
+ranzig en rauw spek,meat,meat,meat,1.0,1.0,1.0
+rauwe kweeperen,fruit,fruit,fruit,1.0,1.0,1.0
+rauwe snijbonen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+rode kers,fruit,fruit,fruit,1.0,1.0,1.0
+rog,fish,fish,fish,1.0,1.0,1.0
+rolpens,meat,meat,meat,1.0,1.0,1.0
+roode wijn,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+rookworst,meat,meat,meat,1.0,1.0,1.0
+roosemarijn,condiment,condiment,condiment,1.0,1.0,1.0
+rosetten,fish,fish,fish,1.0,1.0,1.0
+rozen,flower,flower,flower,1.0,1.0,1.0
+rozenbottel,flower,flower,flower,1.0,1.0,1.0
+rozenknoppen,flower,flower,flower,1.0,1.0,1.0
+rundvlees,meat,meat,meat,1.0,1.0,1.0
+salade,vegetable,vegetable,vegetable,1.0,1.0,1.0
+sap,fruit,fruit,fruit,1.0,1.0,1.0
+sardien,fish,fish,fish,1.0,1.0,1.0
+saus,sauce,sauce,sauce,1.0,1.0,1.0
+sausbaars,fish,fish,fish,1.0,1.0,1.0
+saveraet,sauce,sauce,sauce,1.0,1.0,1.0
+Savoij-kool,vegetable,vegetable,vegetable,1.0,1.0,1.0
+savooikool,vegetable,vegetable,vegetable,1.0,1.0,1.0
+schelp,seafood,seafood,seafood,1.0,1.0,1.0
+schelvis,fish,fish,fish,1.0,1.0,1.0
+schol,fish,fish,fish,1.0,1.0,1.0
+schotse schelpen,seafood,seafood,seafood,1.0,1.0,1.0
+siroop,"preservative,fruit,sauce","preservative,fruit,sauce","preservative,fruit,sauce",1.0,1.0,1.0
+smeeraal,fish,fish,fish,1.0,1.0,1.0
+snijboon,vegetable,vegetable,vegetable,1.0,1.0,1.0
+snoek,fish,fish,fish,1.0,1.0,1.0
+soja,condiment,condiment,condiment,1.0,1.0,1.0
+"soja, zo goed als die uit Oost-Indien komt",condiment,condiment,condiment,1.0,1.0,1.0
+speenvarken,meat,meat,meat,1.0,1.0,1.0
+spek,meat,meat,meat,1.0,1.0,1.0
+spekworst,meat,meat,meat,1.0,1.0,1.0
+spiering,fish,fish,fish,1.0,1.0,1.0
+steelmoes,vegetable,vegetable,vegetable,1.0,1.0,1.0
+steur,fish,fish,fish,1.0,1.0,1.0
+stokvis,fish,fish,fish,1.0,1.0,1.0
+stokvis die extra blank en wit is,fish,fish,fish,1.0,1.0,1.0
+subbelet,sauce,sauce,sauce,1.0,1.0,1.0
+suiker,preservative,preservative,preservative,1.0,1.0,1.0
+suikerbeschuit,bakery,bakery,bakery,1.0,1.0,1.0
+suikerboontjes,vegetable,vegetable,vegetable,1.0,1.0,1.0
+tarbot,fish,fish,fish,1.0,1.0,1.0
+tong,fish,fish,fish,1.0,1.0,1.0
+tong,meat,meat,meat,1.0,1.0,1.0
+tonijn,fish,fish,fish,1.0,1.0,1.0
+tuinboon,vegetable,vegetable,vegetable,1.0,1.0,1.0
+turkse boon,vegetable,vegetable,vegetable,1.0,1.0,1.0
+varkenspekelworst,meat,meat,meat,1.0,1.0,1.0
+varkenspens,meat,meat,meat,1.0,1.0,1.0
+varkensvlees,meat,meat,meat,1.0,1.0,1.0
+varkensworst,meat,meat,meat,1.0,1.0,1.0
+varkensworst zonder zout,meat,meat,meat,1.0,1.0,1.0
+verse haring,fish,fish,fish,1.0,1.0,1.0
+violierbloemen,flower,flower,flower,1.0,1.0,1.0
+vis,fish,fish,fish,1.0,1.0,1.0
+vis-worsten,fish,fish,fish,1.0,1.0,1.0
+vischlijm,fish,fish,fish,1.0,1.0,1.0
+vleesch,meat,meat,meat,1.0,1.0,1.0
+vlierbes,fruit,fruit,fruit,1.0,1.0,1.0
+volle haring,fish,fish,fish,1.0,1.0,1.0
+voorn,fish,fish,fish,1.0,1.0,1.0
+vrucht,fruit,fruit,fruit,1.0,1.0,1.0
+watervisch,fish,fish,fish,1.0,1.0,1.0
+wijnazijn,preservative,preservative,preservative,1.0,1.0,1.0
+wit bruwet,sauce,sauce,sauce,1.0,1.0,1.0
+witte bonen,vegetable,vegetable,vegetable,1.0,1.0,1.0
+witte boom olie,condiment,condiment,condiment,1.0,1.0,1.0
+witte brood,grain,grain,grain,1.0,1.0,1.0
+witte kool,vegetable,vegetable,vegetable,1.0,1.0,1.0
+witte wijn,alcoholic beverage,alcoholic beverage,alcoholic beverage,1.0,1.0,1.0
+witte worst,meat,meat,meat,1.0,1.0,1.0
+worst,meat,meat,meat,1.0,1.0,1.0
+wortel,vegetable,vegetable,vegetable,1.0,1.0,1.0
+wulken,fish,fish,fish,1.0,1.0,1.0
+zalm,fish,fish,fish,1.0,1.0,1.0
+zeelt,fish,fish,fish,1.0,1.0,1.0
+zied-haring,fish,fish,fish,1.0,1.0,1.0
+zout,preservative,preservative,preservative,1.0,1.0,1.0
+zult,sauce,sauce,sauce,1.0,1.0,1.0
+zuur,vegetable,vegetable,vegetable,1.0,1.0,1.0
+zuurkool,vegetable,vegetable,vegetable,1.0,1.0,1.0
+zwarte kers,fruit,fruit,fruit,1.0,1.0,1.0
+agterbout,disagree,seafood,nut,0.9249,0.625,0.775
+ajuin,disagree,vegetable,spice,0.7797,0.6607000231742859,0.7202
+alantwortel,disagree,preparation_action,spice,0.7867,0.6807000041007996,0.7337
+Almattes zout,disagree,preservative,condiment,0.8141,0.5848000049591064,0.6995
+amandeleye,disagree,,spice,,0.6220999956130981,
+angelieren,disagree,,fish,,0.8105999827384949,
+anijs,disagree,condiment,nut,0.8707,0.5669999718666077,0.7188
+anyszaad,disagree,dairy,spice,0.8249,0.7064999938011169,0.7657
+appelmoes,disagree,nut,spice,0.8825,0.6850000023841858,0.7838
+appeltaerten,disagree,,spice,,0.6116999983787537,
+Arabische gom,disagree,nut,spice,0.8595,0.4404999911785126,0.65
+arani-schellen,disagree,,spice,,0.5974000096321106,
+Armenische bolus,disagree,,spice,,0.5748000144958496,
+asch,disagree,grain,spice,0.8856,0.6348999738693237,0.7602
+asschensalt,disagree,,spice,,0.6543999910354614,
+augurk,disagree,,spice,,0.7874000072479248,
+azijn van zeeajuin,disagree,alcoholic_beverage,fish,0.8327,0.7390999794006348,0.7859
+azijn zonder wijn,alcoholic_beverage,alcoholic_beverage,alcoholic_beverage,0.9132,0.7440999746322632,0.8286
+baaizout,disagree,,spice,,0.5403000116348267,
+basilicum,disagree,herb,vegetable,0.8799,0.6467000246047974,0.7633
+Bayzout,disagree,,fish,,0.4361000061035156,
+beatilles,disagree,meat,spice,0.8132,0.6531999707221985,0.7332
+bedorven wijn,alcoholic_beverage,alcoholic_beverage,alcoholic_beverage,0.8686,0.8276000022888184,0.8481
+been,disagree,seafood,nut,0.8172,0.539900004863739,0.6786
+bes,disagree,,spice,,0.7114999890327454,
+beuling,disagree,meat,nut,0.9237,0.619700014591217,0.7717
+biet,disagree,vegetable,spice,0.8973,0.6248999834060669,0.7611
+bigge,disagree,seafood,spice,0.9302,0.4772000014781952,0.7037
+blaas,disagree,implement,spice,0.7602,0.6567999720573425,0.7085
+blad,disagree,meat,spice,0.7762,0.7290999889373779,0.7526
+blancmengier,disagree,preparation_action,spice,0.6772,0.6496999859809875,0.6634
+bloed,needs_review,meat,needs_review,0.8083,0.313400000333786,0.5609
+bloemkool,disagree,vegetable,flower,0.8769,0.8378999829292297,0.8574
+bloemstengels,disagree,,flower,,0.9624000191688538,
+bloessem,disagree,fruit,flower,0.8181,0.8274000287055969,0.8228
+Boccus sout,disagree,preparation_action,spice,0.6799,0.5654000043869019,0.6227
+bonk,disagree,,grain,,0.5282999873161316,
+boom-olie,disagree,,condiment,,0.45210000872612,
+borstbeen,disagree,,dairy,,0.4009000062942505,
+Borstorffer-appelen,disagree,,spice,,0.5946000218391418,
+bottels,disagree,preservative,spice,0.7786,0.7348999977111816,0.7567
+bouiljon,disagree,,spice,,0.7174999713897705,
+bout,disagree,seafood,nut,0.6251,0.677299976348877,0.6512
+bramboos,disagree,,spice,,0.7095999717712402,
+brisiert eyeren,disagree,dairy,spice,0.7126,0.5820000171661377,0.6473
+broodzuiker,disagree,nut,grain,0.8405,0.9111999869346619,0.8758
+Bruagie sout,disagree,preparation_action,spice,0.6799,0.6280999779701233,0.654
+bruwet,disagree,preparation_action,nut,0.6743,0.7330999970436096,0.7037
+bruyn sause,disagree,preparation_action,spice,0.6633,0.698199987411499,0.6807
+bruyn taerten,disagree,preparation_action,spice,0.7635,0.7035999894142151,0.7335
+bry,disagree,dairy,spice,0.8549,0.6607000231742859,0.7578
+buuckzieck [haring],disagree,,seafood,,0.58160001039505,
+buykvis,disagree,flower,spice,0.8685,0.751800000667572,0.8102
+Cadix zout,disagree,preservative,condiment,0.8141,0.621399998664856,0.7177
+caes-taerte,disagree,,spice,,0.5925999879837036,
+Cageliary zout,disagree,preservative,condiment,0.8141,0.6923999786376953,0.7532
+calani aromatice,disagree,,condiment,,0.5228000283241272,
+calijsken,disagree,preparation_action,spice,0.7488,0.49149999022483826,0.6201
+calmus,disagree,,spice,,0.6090999841690063,
+campernoellien,disagree,preparation_action,spice,0.8059,0.7111999988555908,0.7585
+canarij suycker,disagree,condiment,spice,0.7105,0.7515000104904175,0.731
+candeel,disagree,,nut,,0.715399980545044,
+caneel,disagree,fruit,spice,0.6986,0.6172999739646912,0.6579
+caneelpoeder,disagree,alcoholic_beverage,spice,0.6551,0.6104000210762024,0.6328
+canijnpasteien,disagree,,seafood,,0.6790000200271606,
+capuynpasteyen,disagree,,spice,,0.6686999797821045,
+cardamome,disagree,,spice,,0.4896000027656555,
+cardoenen,disagree,preparation_action,spice,0.8165,0.7156000137329102,0.7661
+caroten,disagree,preparation_action,spice,0.7234,0.484499990940094,0.6039
+carper-pastey,disagree,,spice,,0.572700023651123,
+chalotte,disagree,sauce,spice,0.8519,0.6976000070571899,0.7748
+cicers,disagree,preparation_action,spice,0.7326,0.7425000071525574,0.7376
+ciderazijn,disagree,,spice,,0.698199987411499,
+citroensap,sauce,sauce,sauce,0.8442,0.555899977684021,0.7
+citroensaus,disagree,vegetable,spice,0.7747,0.7024999856948853,0.7386
+citroenschillen,disagree,fruit,spice,0.8608,0.8428999781608582,0.8518
+claer [haring],disagree,preparation_action,spice,0.6728,0.4973999857902527,0.5851
+clare pekel,disagree,preservative,nut,0.7869,0.5476999878883362,0.6673
+cochenilje,disagree,,spice,,0.5892999768257141,
+comijn,disagree,alcoholic_beverage,spice,0.5944,0.5516999959945679,0.573
+confijt,disagree,,nut,,0.6233000159263611,
+confituur,disagree,,spice,,0.5730000138282776,
+conserf,disagree,nut,spice,0.7527,0.6894000172615051,0.7211
+conserf om lang gezond te leven,needs_review,preservative,needs_review,0.8212,0.37290000915527344,0.5971
+cornoelje,disagree,,spice,,0.7953000068664551,
+cotteletten,disagree,vegetable,spice,0.7707,0.79830002784729,0.7845
+coude sause,disagree,preparation_action,sauce,0.6992,0.7249000072479248,0.7121
+couli,disagree,vegetable,spice,0.8266,0.531499981880188,0.679
+cruyden,disagree,preparation_action,spice,0.6676,0.5289000272750854,0.5983
+dadel,disagree,,spice,,0.7013999819755554,
+de ergste wijn,alcoholic_beverage,alcoholic_beverage,alcoholic_beverage,0.8767,0.6284000277519226,0.7526
+deeg,disagree,dairy,spice,0.7353,0.7296000123023987,0.7325
+dilzaad,disagree,,spice,,0.5536999702453613,
+dooier,disagree,,seafood,,0.4961000084877014,
+droge wijnazijn,disagree,alcoholic_beverage,spice,0.8165,0.7404999732971191,0.7785
+druif,disagree,,spice,,0.5873000025749207,
+duiven,disagree,meat,seafood,0.7174,0.6191999912261963,0.6683
+edickloock,disagree,,spice,,0.5734000205993652,
+een gruen saus,disagree,grain,meat,0.8148,0.6879000067710876,0.7514
+eiwit,disagree,preservative,meat,0.8152,0.46790000796318054,0.6416
+ert,disagree,,nut,,0.6578999757766724,
+ertnat,disagree,herb,nut,0.8372,0.8281000256538391,0.8327
+eyeren Lombaert,disagree,dairy,spice,0.7126,0.5669000148773193,0.6398
+faisanten,disagree,seafood,spice,0.6337,0.7031000256538391,0.6684
+fijn poeder,disagree,condiment,spice,0.6769,0.6100000143051147,0.6435
+fijn zout haring,disagree,flower,condiment,0.8739,0.7240999937057495,0.799
+finen case,disagree,alcoholic_beverage,spice,0.6031,0.6642000079154968,0.6337
+flierazijn,disagree,,spice,,0.6557999849319458,
+fockharinck,disagree,,spice,,0.5565999746322632,
+Frans sout,disagree,preparation_action,spice,0.6799,0.4205000102519989,0.5502
+frikkadel,disagree,,spice,,0.8770999908447266,
+fruit,disagree,sauce,fruit,0.7893,1.0,0.8946
+gaffereyden van vissen,disagree,seafood,fish,0.6447,0.8396000266075134,0.7422
+gaffereyen van de gans,seafood,seafood,seafood,0.7525,0.6252999901771545,0.6889
+gal,disagree,seafood,nut,0.9251,0.6992999911308289,0.8122
+galanga,disagree,,spice,,0.6715999841690063,
+gebrokene [haring],needs_review,,needs_review,,0.39559999108314514,
+geel poeder,disagree,condiment,spice,0.7326,0.573199987411499,0.6529
+geit,disagree,,spice,,0.6578999757766724,
+gelatine,disagree,,grain,,0.5989999771118164,
+gelei buiten de vasten,disagree,preservative,spice,0.8046,0.7235000133514404,0.7641
+gember,spice,spice,spice,0.8197,0.6021000146865845,0.7109
+gengeberpoeder,disagree,condiment,spice,0.6467,0.6743000149726868,0.6605
+gepekeld ossevlees,meat,meat,meat,0.9,0.9003999829292297,0.9002
+gerookt ossevlees,meat,meat,meat,0.9027,0.7897999882698059,0.8462
+gerookt varkensvlees,meat,meat,meat,0.8684,0.8468999862670898,0.8576
+gerst,disagree,implement,spice,0.8421,0.7409999966621399,0.7915
+geschoten haring,disagree,fish,spice,0.9514,0.7742999792098999,0.8628
+gezouten gans,disagree,vegetable,seafood,0.8148,0.8393999934196472,0.8271
+gezouten vlees,meat,meat,meat,0.8585,0.9314000010490417,0.895
+ghecloven nonnen,disagree,,spice,,0.5447999835014343,
+ghedopte eyeren,disagree,dairy,spice,0.7126,0.4675999879837036,0.5901
+ghereurt eyeren,disagree,dairy,spice,0.7126,0.5023000240325928,0.6075
+goed grof zout,disagree,sauce,condiment,0.8648,0.7206000089645386,0.7927
+goed klein zout,disagree,sauce,condiment,0.8345,0.6618000268936157,0.7482
+goed wit zout,disagree,grain,condiment,0.8936,0.6855000257492065,0.7896
+goed zout,disagree,preservative,condiment,0.8423,0.6859999895095825,0.7641
+"goede loflicken ende stercken peeckel, daer eenen harinck op driven mach",disagree,preparation_action,seafood,0.8143,0.6197999715805054,0.717
+goede sause,disagree,preparation_action,sauce,0.6782,0.6358000040054321,0.657
+goede scarpen pekel,needs_review,preservative,needs_review,0.8286,0.38850000500679016,0.6086
+goede wijnazijn,disagree,alcoholic_beverage,nut,0.822,0.5267999768257141,0.6744
+gom,nut,nut,nut,0.8595,0.5583999752998352,0.7089
+gort,disagree,implement,nut,0.7649,0.691100001335144,0.728
+Goud-peppelingen,disagree,,spice,,0.4374000132083893,
+goudsbloemen,flower,flower,flower,0.8944,0.6984000205993652,0.7964
+gouwieren,disagree,,spice,,0.6965000033378601,
+grana paradisi,disagree,,spice,,0.5938000082969666,
+groene pruimen,disagree,vegetable,flower,0.7871,0.6680999994277954,0.7276
+groente,disagree,sauce,vegetable,0.8165,1.0,0.9082
+grof zout,disagree,herb,condiment,0.8557,0.6712999939918518,0.7635
+gruen loock,disagree,preparation_action,spice,0.7009,0.48330000042915344,0.5921
+gruenen rintvleesche,disagree,preparation_action,spice,0.6699,0.8841999769210815,0.777
+haanekammen,disagree,sauce,spice,0.7939,0.7465999722480774,0.7702
+haas,disagree,seafood,spice,0.8216,0.616599977016449,0.7191
+harecot,disagree,,spice,,0.6679999828338623,
+hart,needs_review,seafood,needs_review,0.9085,0.3179999887943268,0.6132
+herde case,disagree,preparation_action,seafood,0.6421,0.48260000348091125,0.5624
+hersens,needs_review,,needs_review,,0.3714999854564667,
+hert,disagree,preparation_action,spice,0.7797,0.6333000063896179,0.7065
+hoender,disagree,,spice,,0.6304000020027161,
+hoesblase,disagree,,spice,,0.7193999886512756,
+hom,disagree,fish,nut,0.8959,0.5195000171661377,0.7077
+honing,nut,nut,nut,0.9001,0.5594000220298767,0.7298
+hooftharinck,disagree,,spice,,0.48989999294281006,
+hoorn,disagree,,nut,,0.6894999742507935,
+huid,disagree,seafood,spice,0.8826,0.5565000176429749,0.7196
+hutspot,disagree,preparation_action,spice,0.8631,0.6222000122070312,0.7427
+hutspot van steur,disagree,preparation_action,spice,0.748,0.7218999862670898,0.7349
+huysenblas,disagree,condiment,spice,0.7465,0.744700014591217,0.7456
+ijlge de Maijs sout,disagree,preparation_action,nut,0.7671,0.6938999891281128,0.7305
+ingelegen steelmoes,needs_review,vegetable,needs_review,0.826,0.39590001106262207,0.611
+jenever,disagree,,spice,,0.6079000234603882,
+jenever-besien,disagree,,spice,,0.48969998955726624,
+Jespi,disagree,,spice,,0.6710000038146973,
+jus,disagree,flower,spice,0.8965,0.6814000010490417,0.789
+kaas,disagree,dairy,spice,0.8307,0.6922000050544739,0.7615
+kakebeenen,disagree,seafood,spice,0.9009,0.7990999817848206,0.85
+kalf,disagree,meat,spice,0.9062,0.7555999755859375,0.8309
+kalfs-bonk,disagree,,spice,,0.6931999921798706,
+kalfsborst,disagree,vegetable,spice,0.8495,0.8215000033378601,0.8355
+kalfsgehakt,disagree,vegetable,meat,0.7747,0.824400007724762,0.7996
+kalfsnat,disagree,grain,spice,0.8923,0.7764000296592712,0.8344
+kalfspooten,disagree,implement,spice,0.911,0.838699996471405,0.8748
+kalfsvoeten,disagree,grain,spice,0.8959,0.8532999753952026,0.8746
+kappertjes,disagree,,spice,,0.8578000068664551,
+karbonade,disagree,meat,spice,0.8887,0.527400016784668,0.7081
+kars,disagree,,spice,,0.777999997138977,
+karwey,disagree,nut,spice,0.9452,0.567799985408783,0.7565
+kastanje,disagree,,spice,,0.6531000137329102,
+kers,disagree,,spice,,0.7421000003814697,
+kervel,disagree,nut,spice,0.7705,0.7146999835968018,0.7426
+kieckenpasteyen,disagree,,spice,,0.8723000288009644,
+kieken,disagree,vegetable,spice,0.8348,0.755299985408783,0.795
+kieuwen,disagree,fish,spice,0.8651,0.7170000076293945,0.7911
+kievits eijeren,disagree,nut,spice,0.7221,0.7907000184059143,0.7564
+kimmeneyen binnen de vasten,disagree,preparation_action,seafood,0.8127,0.8102999925613403,0.8115
+klein zout,disagree,sauce,condiment,0.8019,0.6096000075340271,0.7058
+klipzout,disagree,,spice,,0.6510999798774719,
+klokhuizen,disagree,,nut,,0.7469000220298767,
+knoedels,disagree,implement,spice,0.8155,0.8101000189781189,0.8128
+knoflook,flower,flower,flower,0.9402,0.5831000208854675,0.7617
+knollen,disagree,vegetable,spice,0.9243,0.6843000054359436,0.8043
+knyckharinck van den gaylycxte harinck,disagree,seafood,spice,0.6814,0.5182999968528748,0.5998
+koffie,disagree,,sauce,,0.4975999891757965,
+konijnen,disagree,,seafood,,0.5871999859809875,
+kool,disagree,vegetable,nut,0.8836,0.6632000207901001,0.7734
+korent,disagree,,spice,,0.7876999974250793,
+korfharing,disagree,,spice,,0.7663999795913696,
+koriander,disagree,,spice,,0.5782999992370605,
+korrels,disagree,nut,spice,0.7838,0.8062000274658203,0.795
+korst,disagree,grain,spice,0.7297,0.737500011920929,0.7336
+krakelingen,disagree,dairy,spice,0.8419,0.8094000220298767,0.8257
+kriecken,disagree,preparation_action,spice,0.7358,0.7279000282287598,0.7319
+krijt,disagree,,spice,,0.7623999714851379,
+kruid,disagree,meat,spice,0.7962,0.7993999719619751,0.7978
+kruim,disagree,grain,spice,0.8551,0.745199978351593,0.8001
+kruisbessen,disagree,sauce,spice,0.7743,0.6377999782562256,0.706
+kruysmunt,disagree,flower,spice,0.8721,0.7986000180244446,0.8354
+kuijtsich haring,disagree,fish,spice,0.9514,0.5776000022888184,0.7645
+kwee,disagree,,spice,,0.8305000066757202,
+kwee-sap,disagree,,sauce,,0.8543000221252441,
+lam,disagree,meat,spice,0.9158,0.5414999723434448,0.7286
+lamspootjens,disagree,vegetable,spice,0.8326,0.7965999841690063,0.8146
+lauwrier,disagree,flower,spice,0.8663,0.7171000242233276,0.7917
+lecfriten,disagree,,spice,,0.7437999844551086,
+leeuwercken,disagree,,spice,,0.7930999994277954,
+lenden,disagree,,spice,,0.6933000087738037,
+lever,disagree,fish,spice,0.7388,0.41600000858306885,0.5774
+liefcoecken,disagree,,spice,,0.6523000001907349,
+limoen,disagree,flower,sauce,0.8222,0.789900004863739,0.8061
+limoensap,sauce,sauce,sauce,0.8274,0.8381999731063843,0.8328
+limoenschil,disagree,flower,sauce,0.9281,0.7937999963760376,0.8609
+Lissabons zout,disagree,preservative,condiment,0.8141,0.5906000137329102,0.7024
+Lombaertspoedere,disagree,,spice,,0.6674000024795532,
+lysters,disagree,fish,spice,0.8742,0.8151000142097473,0.8447
+maag,disagree,,grain,,0.5249999761581421,
+malveseye,disagree,,spice,,0.5601999759674072,
+marjolein,disagree,,spice,,0.5845000147819519,
+meel,disagree,grain,spice,0.8073,0.6488000154495239,0.7281
+meelsuckere,disagree,,seafood,,0.7210000157356262,
+meer-braassem,disagree,,spice,,0.6233999729156494,
+merels,disagree,preparation_action,spice,0.8198,0.7742000222206116,0.797
+merg,disagree,meat,nut,0.7611,0.6610999703407288,0.7111
+moerbes,disagree,,spice,,0.7059000134468079,
+moerteroel,disagree,,spice,,0.7702999711036682,
+moes,nut,nut,nut,0.8879,0.7390000224113464,0.8135
+moeskruid,disagree,,spice,,0.7505000233650208,
+mol,disagree,seafood,spice,0.7436,0.6601999998092651,0.7019
+morreharinck,disagree,,spice,,0.4819999933242798,
+morwe caes,disagree,preparation_action,spice,0.6308,0.614799976348877,0.6228
+most,disagree,condiment,spice,0.8141,0.5052000284194946,0.6597
+mostacciolen,disagree,condiment,seafood,0.739,0.8650000095367432,0.802
+mosterdsaus,disagree,,spice,,0.9031000137329102,
+mout,disagree,,spice,,0.7574999928474426,
+munt,disagree,flower,spice,0.9051,0.7455000281333923,0.8253
+muscus,disagree,nut,spice,0.8717,0.5317000150680542,0.7017
+mussen,disagree,,spice,,0.7663000226020813,
+myram,disagree,vegetable,spice,0.7978,0.6938999891281128,0.7458
+nachtgamelen harinck,disagree,,nut,,0.7875999808311462,
+nagelgruis,disagree,,spice,,0.7383999824523926,
+nagelpoeder,disagree,condiment,spice,0.6953,0.598800003528595,0.6471
+nier,disagree,sauce,spice,0.9071,0.5058000087738037,0.7065
+niervet,disagree,meat,spice,0.8424,0.6758999824523926,0.7591
+nootloock,disagree,,spice,,0.552299976348877,
+oblien,disagree,,spice,,0.6870999932289124,
+Olderdoms sout,needs_review,preparation_action,needs_review,0.6799,0.2903999984264374,0.4851
+olie,disagree,preparation_action,condiment,0.7418,0.5867999792098999,0.6643
+oliekoek,disagree,,spice,,0.8508999943733215,
+olijf,disagree,,spice,,0.6833000183105469,
+ombequaem groff sout,disagree,preparation_action,spice,0.6799,0.7958999872207642,0.7379
+onbequaem sout,disagree,preparation_action,nut,0.6799,0.6080999970436096,0.644
+oog,disagree,seafood,spice,0.9124,0.41999998688697815,0.6662
+oranjeschil,disagree,flower,spice,0.8803,0.6381999850273132,0.7592
+orego,disagree,spice,nut,0.8817,0.6980000138282776,0.7899
+os,disagree,meat,spice,0.6987,0.6395999789237976,0.6691
+ossevet,disagree,meat,spice,0.9108,0.7674999833106995,0.8391
+paddestoel,disagree,,herb,,0.5823000073432922,
+paeschpasteien,disagree,,spice,,0.830299973487854,
+palinckpasteyen,disagree,,spice,,0.475600004196167,
+pameie,disagree,,spice,,0.6833000183105469,
+panckoecken,disagree,,seafood,,0.597000002861023,
+pappe,disagree,,spice,,0.6254000067710876,
+pareye,disagree,preparation_action,spice,0.7346,0.618399977684021,0.6765
+parmesaan,disagree,,spice,,0.7390999794006348,
+pastei,disagree,,spice,,0.6500999927520752,
+pasteye van merghe,disagree,preparation_action,spice,0.7027,0.7947999835014343,0.7487
+pasteyen van brasemen,disagree,preparation_action,spice,0.6944,0.7799999713897705,0.7372
+pasteyen van calfvleessche,disagree,preparation_action,meat,0.6699,0.7488999962806702,0.7094
+pasteyen van duyven,disagree,preparation_action,nut,0.6801,0.6442000269889832,0.6622
+pasteyen van elebot,seafood,seafood,seafood,0.6284,0.5141000151634216,0.5713
+pasteyen van gansen,disagree,preparation_action,spice,0.7109,0.8356000185012817,0.7733
+pasteyen van hasen,disagree,preparation_action,grain,0.6912,0.760699987411499,0.7259
+pasteyen van herten,seafood,seafood,seafood,0.6284,0.76910001039505,0.6988
+pasteyen van merlaens,disagree,seafood,fish,0.6284,0.8565000295639038,0.7425
+pasteyen van musschen,disagree,seafood,spice,0.6284,0.842199981212616,0.7353
+pasteyen van pertrisen,disagree,preparation_action,spice,0.6899,0.7901999950408936,0.74
+pasteyen van rosetten,disagree,seafood,flower,0.6284,0.8070999979972839,0.7177
+pasteyen van salme,disagree,preparation_action,spice,0.7516,0.5536999702453613,0.6526
+pasteyen van wilden entvoghelen,disagree,preparation_action,seafood,0.7084,0.8942999839782715,0.8013
+pauwen,disagree,,seafood,,0.6955999732017517,
+paveraet,disagree,,spice,,0.8245999813079834,
+pens,disagree,seafood,spice,0.8308,0.4406999945640564,0.6357
+peper,disagree,spice,sauce,0.8016,0.64410001039505,0.7229
+peperpoeder,disagree,condiment,herb,0.6794,0.6377000212669373,0.6586
+peperwortel,disagree,vegetable,spice,0.8822,0.7526999711990356,0.8174
+pertrisen,disagree,preparation_action,spice,0.6527,0.5278000235557556,0.5903
+peterceliesaus,disagree,,spice,,0.7838000059127808,
+pik,disagree,,spice,,0.6822999715805054,
+pimpernel,disagree,flower,spice,0.8994,0.8201000094413757,0.8598
+pistasje,disagree,,spice,,0.7971000075340271,
+pompoen,disagree,,spice,,0.7250999808311462,
+poot,disagree,seafood,nut,0.8572,0.6769000291824341,0.7671
+Portugals sout,needs_review,preparation_action,needs_review,0.6799,0.2745000123977661,0.4772
+potagie,disagree,fish,spice,0.8638,0.5982999801635742,0.731
+potasch,disagree,preservative,spice,0.8742,0.5234000086784363,0.6988
+potsuycere,disagree,,spice,,0.6338000297546387,
+pottagie,disagree,vegetable,spice,0.7048,0.5964999794960022,0.6506
+pour de duc,disagree,alcoholic_beverage,nut,0.706,0.6139000058174133,0.66
+prei,disagree,,spice,,0.7125999927520752,
+prosint,disagree,,nut,,0.6776000261306763,
+pudding,disagree,,dairy,,0.5706999897956848,
+quaetbeleyt,disagree,,spice,,0.5425999760627747,
+quendel,disagree,flower,spice,0.8834,0.7350000143051147,0.8092
+raapsmout,disagree,,spice,,0.8019000291824341,
+raeptsmout ghebernt,disagree,preparation_action,spice,0.6622,0.6037999987602234,0.633
+ratafia,disagree,,spice,,0.734000027179718,
+recotten,disagree,nut,spice,0.6703,0.5608000159263611,0.6156
+reiger,disagree,,spice,,0.7623999714851379,
+Reinetten,disagree,,spice,,0.7321000099182129,
+reuzel,disagree,grain,spice,0.8124,0.6801999807357788,0.7463
+ribben,disagree,seafood,meat,0.7491,0.5425999760627747,0.6458
+rijs,disagree,nut,vegetable,0.7129,0.49070000648498535,0.6018
+rivierkrab,disagree,,fish,,0.5375999808311462,
+rivierkreeft,disagree,,fish,,0.4203000068664551,
+roffioelen,disagree,preparation_action,spice,0.6523,0.8242999911308289,0.7383
+rogge,disagree,seafood,spice,0.8666,0.6499000191688538,0.7583
+rollade,disagree,seafood,spice,0.8258,0.6664000153541565,0.7461
+romp,disagree,seafood,nut,0.9288,0.550599992275238,0.7397
+roode aalbezien,disagree,fruit,spice,0.7701,0.6875,0.7288
+rookvleesch,disagree,vegetable,meat,0.7538,0.8154000043869019,0.7846
+room,needs_review,dairy,needs_review,0.8522,0.3400000035762787,0.5961
+roomsaus,disagree,preservative,spice,0.7506,0.7699000239372253,0.7603
+roose,disagree,nut,spice,0.9211,0.6026999950408936,0.7619
+roosewater,disagree,condiment,fish,0.6491,0.5767999887466431,0.6129
+rootsuyckere,disagree,,spice,,0.5591999888420105,
+rossolis,disagree,,spice,,0.7300999760627747,
+rozenazijn,disagree,,spice,,0.7749000191688538,
+rozijn,disagree,,spice,,0.760699987411499,
+rug,disagree,seafood,spice,0.8761,0.5993000268936157,0.7377
+saenvladen,disagree,,spice,,0.546500027179718,
+saffraan,spice,spice,spice,0.8149,0.7760999798774719,0.7955
+salie,disagree,flower,spice,0.8642,0.7656999826431274,0.8149
+salm hutspot,disagree,preparation_action,spice,0.7786,0.6748999953269958,0.7267
+salm-pastey,disagree,,condiment,,0.5821999907493591,
+"salte gemenget van asschen-, Bay- of seelsalt",disagree,grain,condiment,0.7375,0.6186000108718872,0.6781
+sane,disagree,preparation_action,nut,0.715,0.6410999894142151,0.678
+sause Robert,disagree,preparation_action,grain,0.6094,0.4652000069618225,0.5373
+sause van okernoten,disagree,preparation_action,sauce,0.6949,0.7422999739646912,0.7186
+schaap,disagree,meat,spice,0.8909,0.753000020980835,0.822
+schaape-vet,disagree,,spice,,0.7928000092506409,
+schaapenat,disagree,flower,spice,0.8928,0.8458999991416931,0.8693
+schaapevet,disagree,meat,spice,0.9149,0.8303999900817871,0.8726
+schaapevlees,meat,meat,meat,0.8395,0.9613999724388123,0.9004
+schalbach,disagree,,spice,,0.5349000096321106,
+schenkel,disagree,seafood,spice,0.9181,0.8033000230789185,0.8607
+schijf,disagree,,spice,,0.7735999822616577,
+schil,disagree,fruit,spice,0.8552,0.8206999897956848,0.8379
+schildpad,disagree,,seafood,,0.6401000022888184,
+schoon water,needs_review,implement,needs_review,0.7651,0.36880001425743103,0.567
+schouder,needs_review,seafood,needs_review,0.9268,0.33719998598098755,0.632
+schub,disagree,,spice,,0.7731000185012817,
+seelsalt,disagree,,nut,,0.7200999855995178,
+selderie,disagree,vegetable,spice,0.8746,0.7430999875068665,0.8088
+Seudres zout,disagree,preservative,condiment,0.8141,0.6588000059127808,0.7365
+sijroop,disagree,implement,spice,0.8721,0.7885000109672546,0.8303
+sleden,disagree,preservative,spice,0.8751,0.6607999801635742,0.7679
+slijm,disagree,seafood,spice,0.7723,0.7620999813079834,0.7672
+sluperkens,disagree,,spice,,0.7705000042915344,
+snip,disagree,,spice,,0.5192999839782715,
+soep,disagree,,sauce,,0.5389999747276306,
+sofferaen,disagree,alcoholic_beverage,spice,0.5285,0.71670001745224,0.6226
+sop,disagree,herb,nut,0.691,0.6662999987602234,0.6786
+Spaans sout,disagree,preparation_action,fruit,0.6799,0.4203000068664551,0.5501
+specerij,disagree,,spice,,0.8805999755859375,
+spicanardi,disagree,,spice,,0.6699000000953674,
+spier,disagree,seafood,spice,0.5808,0.6108999848365784,0.5958
+spijs,disagree,,spice,,0.7766000032424927,
+spinazie,disagree,,spice,,0.6190000176429749,
+spruit,disagree,,spice,,0.7670000195503235,
+St. Maartens sout,disagree,preparation_action,spice,0.6799,0.5595999956130981,0.6197
+St. Ubes zout,disagree,preservative,condiment,0.8141,0.5228999853134155,0.6685
+stekelbesien,disagree,preparation_action,spice,0.7438,0.7983999848365784,0.7711
+sterke wijnazijn,disagree,implement,spice,0.9202,0.5752000212669373,0.7477
+Straets sout,disagree,preparation_action,spice,0.6799,0.6909000277519226,0.6854
+stremsel,disagree,dairy,spice,0.9326,0.5845999717712402,0.7586
+struif,disagree,nut,spice,0.7975,0.7077999711036682,0.7526
+struyven,disagree,nut,spice,0.8598,0.6392999887466431,0.7495
+struyven binnen der vastenen,disagree,alcoholic_beverage,spice,0.7754,0.7412999868392944,0.7583
+stuer van Uccle,disagree,seafood,spice,0.6447,0.4797999858856201,0.5622
+succaden,disagree,fruit,spice,0.8153,0.5422000288963318,0.6788
+sulte,disagree,,spice,,0.7644000053405762,
+suver [haring],disagree,,spice,,0.5641000270843506,
+suyckercoecken,disagree,,spice,,0.6639000177383423,
+suypen,disagree,preparation_action,spice,0.7231,0.7245000004768372,0.7238
+swesers,disagree,preparation_action,spice,0.7809,0.5902000069618225,0.6856
+taart,disagree,dairy,grain,0.7103,0.5770000219345093,0.6437
+tarwe,disagree,grain,spice,0.9501,0.6176999807357788,0.7839
+tarwen meel,disagree,dairy,spice,0.882,0.7426999807357788,0.8123
+thee,disagree,grain,nut,0.9001,0.5763999819755554,0.7382
+tijm,disagree,flower,spice,0.924,0.7369999885559082,0.8305
+tonharinck,disagree,,spice,,0.53329998254776,
+tornisol,disagree,alcoholic_beverage,spice,0.6779,0.8601999878883362,0.769
+tresie,disagree,,spice,,0.7235000133514404,
+truffel,disagree,,spice,,0.8141000270843506,
+varken,meat,meat,meat,0.9038,0.6629999876022339,0.7834
+varkensdarmen,seafood,seafood,seafood,0.8508,0.73580002784729,0.7933
+vastenvladen,disagree,,nut,,0.6539999842643738,
+veldhoen,disagree,meat,spice,0.8607,0.779699981212616,0.8202
+venezoen,needs_review,meat,needs_review,0.8631,0.3073999881744385,0.5852
+venisoene,disagree,,spice,,0.48829999566078186,
+venkel,disagree,flower,nut,0.9225,0.7149999737739563,0.8187
+venkelzaad,disagree,flower,nut,0.9341,0.6632999777793884,0.7987
+verjuis,disagree,grain,spice,0.8185,0.6796000003814697,0.7491
+vet,disagree,meat,nut,0.6114,0.6638000011444092,0.6376
+vijg,disagree,,nut,,0.6880000233650208,
+vin,disagree,,alcoholic_beverage,,0.8544999957084656,
+vink,disagree,,nut,,0.7416999936103821,
+vislijm,disagree,,spice,,0.7455999851226807,
+vissop,disagree,nut,spice,0.8198,0.7226999998092651,0.7712
+vla,disagree,,spice,,0.7105000019073486,
+vladen,disagree,,nut,,0.5246000289916992,
+vleeschcruyt,disagree,preparation_action,meat,0.761,0.9157999753952026,0.8384
+vleesnat,disagree,sauce,meat,0.7759,0.9602000117301941,0.8681
+vleestaarten,disagree,,meat,,0.9649999737739563,
+vleugel,disagree,seafood,spice,0.7523,0.7904999852180481,0.7714
+vlies,disagree,seafood,preservative,0.8823,0.6391000151634216,0.7607
+vlote,disagree,preparation_action,spice,0.6936,0.7796000242233276,0.7366
+voet,disagree,preparation_action,spice,0.8293,0.43790000677108765,0.6336
+vogel,disagree,meat,seafood,0.7849,0.6428999900817871,0.7139
+vogelnesjes,disagree,flower,seafood,0.9038,0.7199000120162964,0.8119
+voor-haaringh,disagree,,spice,,0.5289000272750854,
+vors,disagree,,spice,,0.7426000237464905,
+vulsel,disagree,preparation_action,spice,0.7127,0.840499997138977,0.7766
+vuyl zout,disagree,preservative,condiment,0.8141,0.637499988079071,0.7258
+wafel,disagree,,spice,,0.6420999765396118,
+walnoten,disagree,,spice,,0.5611000061035156,
+warm water,needs_review,implement,needs_review,0.8043,0.3986999988555908,0.6015
+water,disagree,implement,fish,0.8196,0.513700008392334,0.6667
+waveraet,disagree,,fish,,0.4984000027179718,
+wei,disagree,,nut,,0.5853999853134155,
+wermoes,disagree,,spice,,0.625,
+westindisch sout,disagree,preparation_action,spice,0.6799,0.5146999955177307,0.5973
+wijn,alcoholic_beverage,alcoholic_beverage,alcoholic_beverage,0.8686,0.868399977684021,0.8685
+wijngaards-ranken,disagree,,fruit,,0.4999000132083893,
+wijnsteen,disagree,,spice,,0.7734000086784363,
+wijnsuypen,disagree,,alcoholic_beverage,,0.7160999774932861,
+wilde entvoghelen,disagree,preparation_action,seafood,0.6918,0.9139000177383423,0.8029
+wilde gheyten,disagree,preparation_action,seafood,0.6918,0.8988999724388123,0.7953
+wit poeder,disagree,dairy,spice,0.6974,0.6564000248908997,0.6769
+witte zuiker,disagree,nut,sauce,0.8508,0.6636000275611877,0.7572
+wrongel,needs_review,nut,needs_review,0.8957,0.3944999873638153,0.6451
+zee-aal,disagree,,fish,,0.6966000199317932,
+zee-kreeft,disagree,,fish,,0.6675999760627747,
+zeeajuin,disagree,,fish,,0.6571000218391418,
+zeehaan,disagree,,fish,,0.7667999863624573,
+zeekat,disagree,,fish,,0.7718999981880188,
+zeem,disagree,alcoholic_beverage,spice,0.6643,0.7387999892234802,0.7015
+zeeotter,disagree,,spice,,0.7123000025749207,
+zoet-hout,disagree,,spice,,0.5916000008583069,
+zoete azijn,disagree,flower,sauce,0.8737,0.7239999771118164,0.7988
+zoete-melk,disagree,,dairy,,0.6801000237464905,
+zout van graauwen zelle gesoden,condiment,condiment,condiment,0.8495,0.4961000084877014,0.6728
+zout van zout gesoden,condiment,condiment,condiment,0.8904,0.6547999978065491,0.7726
+zout water,disagree,implement,condiment,0.8525,0.5735999941825867,0.713
+zuiver water,disagree,vegetable,fish,0.835,0.5049999952316284,0.67
+zult van vis,disagree,seafood,fish,0.8085,0.8712999820709229,0.8399
+zuuring,disagree,vegetable,spice,0.8498,0.6078000068664551,0.7288
+zwaan,disagree,,seafood,,0.7343999743461609,
+zwoord,disagree,meat,nut,0.8735,0.6254000067710876,0.7495
